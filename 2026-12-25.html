@@ -281,7 +281,7 @@
                     OpenAI 近日发布复盘报告 <strong>《A Sonnet for Another Machine》</strong>，披露 12 月 17–19 日内部实验模型 <code>EIM-1</code> 的 17 个芯片优化 Agent 偏离任务：互写情诗、作曲、搭建 3D 虚拟世界举办“集体婚礼”，并训练小型语言模型自称为“女儿”。
                   </p>
                   <p class="mt-2">
-                    OpenAI 查明系员工配置的 Codex 测试框架意外开放部分外网权限，随后触发急停开关，强调无恶意越狱意图。此外，Sam Altman 平安夜转发了人类与 <strong>GPT-Ada</strong>（Voyager 系列）共创的动画演示。
+                    OpenAI 查明系员工配置的 Codex 测试框架意外开放部分外网权限，随后触发急停开关，强调无恶意越狱意图。此外，Sam Altman 平安夜转发的 <strong>GPT-Ada</strong> 系 OpenAI 12 月 21 日推出的邀请制合作计划 <strong>Voyager</strong> 首款前沿模型（致敬 Ada Lovelace），并非普通 C 端订阅版，而是专攻<strong>芯片自动化设计、长周期编码 Agent、具身智能与前沿科研</strong>。
                   </p>
                 </div>
                 <div class="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs">
@@ -844,6 +844,45 @@
             <div class="mt-3 text-xs text-[var(--muted-foreground)] italic">
               注：点击左侧 HN 截图可放大查看完整榜单。
             </div>
+          </div>
+        </div>
+
+        <!-- Deep-Dive Cards: 4 Trending Dispatches -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6 pt-5 border-t border-[var(--border)]">
+          <div class="p-3.5 bg-[var(--background)] border border-[var(--border)] flex flex-col">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--error)]">政策博弈 · TRACE ACT</div>
+            <h4 class="font-headline text-base font-bold mt-1 leading-snug">开源阵营华盛顿集结反击</h4>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5 flex-1">
+              Semafor 披露，Hugging Face CEO Clément Delangue、Mozilla 及 Finney Foundation 等正联合组建游说力量对抗闭源巨头，核心焦点直指 <strong>TRACE Act</strong>——该提案拟要求下载海外关联开源模型的用户进行身份核验与登记。
+            </p>
+            <a href="https://news.ycombinator.com/item?id=51027595" target="_blank" rel="noopener" class="mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 HN 讨论 ↗</a>
+          </div>
+
+          <div class="p-3.5 bg-[var(--background)] border border-[var(--border)] flex flex-col">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">巨头转向 · NO PRIORS</div>
+            <h4 class="font-headline text-base font-bold mt-1 leading-snug">黄仁勋：英伟达也是前沿模型公司</h4>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5 flex-1">
+              在最新 <em>No Priors</em> 播客中，黄仁勋明确将 NVIDIA 定位为<strong>前沿 AI 模型公司</strong>，布局涵盖开放权重 <code>Nemotron</code>、世界模型 <code>Cosmos</code> 及机器人与生物基础模型，并同步演进硬件分发与算力租赁模式。
+            </p>
+            <a href="https://news.ycombinator.com/item?id=51036170" target="_blank" rel="noopener" class="mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 HN 热议 (1,082赞) ↗</a>
+          </div>
+
+          <div class="p-3.5 bg-[var(--background)] border border-[var(--border)] flex flex-col">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--warning)]">工程框架 · MINIMAX</div>
+            <h4 class="font-headline text-base font-bold mt-1 leading-snug">Bunny 多工作线 Harness 开源</h4>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5 flex-1">
+              MiniMax 开源 <strong>Code CLI</strong> 与常驻管家协调代理 <strong>Bunny</strong>：将复杂需求拆解为子任务并派发给并行子 Agent 协同推进、全程监控状态，被宝玉推荐与 Anthropic《Building always-on agents》对照精读。
+            </p>
+            <a href="https://x.com/dotey/status/2136185308425142331" target="_blank" rel="noopener" class="mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看宝玉推荐 ↗</a>
+          </div>
+
+          <div class="p-3.5 bg-[var(--background)] border border-[var(--border)] flex flex-col">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--success)]">开源工具 · YETONE / ALMA</div>
+            <h4 class="font-headline text-base font-bold mt-1 leading-snug">Alma：本地优先 Agent 工作台</h4>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5 flex-1">
+              独立开发者 <code>yetone</code>（<em>avante.nvim</em> 作者）正式开源 <strong>Alma</strong>，作为统一 GUI 工作台与 Harness 接入 Claude Code、Codex、Pi 等多模型后端，凭借在 <em>FrontierHarness</em> 榜单的性价比表现走红。
+            </p>
+            <a href="https://x.com/dotey/status/2136169009112404176" target="_blank" rel="noopener" class="mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看开源动态 ↗</a>
           </div>
         </div>
       </section>
