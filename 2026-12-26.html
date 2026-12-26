@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The AI Chronicle · 人工智能纪事报 — 2026年12月26日</title>
+  <meta name="description" content="2026年12月26日全球AI前沿情报大报：英王圣诞演说警示AI“白热化”、Sam Altman呼吁设联邦AI监管与智力上限、AI安全研究员“Pace-Quitting”辞职潮、SpaceX/xAI 740亿美元超算版图、Physical Intelligence 206亿美元估值、腾讯Hy4.1 Flash与DeepSeek C端按量计费、9大AI KOL与7档华尔街投资大佬全息日报。" />
+  <meta property="og:title" content="The AI Chronicle · 人工智能纪事报（2026-12-26）" />
+  <meta property="og:description" content="17 处原始信源实拍 · 40+ 条永久直链：全球AI大厂、学术前沿、9大AI KOL与华尔街投资大佬全息日报" />
+  <meta property="og:image" content="https://hehengxu-derek.github.io/ai-chronicle/assets/2026-12-26/01_guardian_king_charles.jpg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #f5efe2;
+      --card: #fbf8f1;
+      --foreground: #1b1916;
+      --muted-foreground: #5a5347;
+      --border: #d0c6b2;
+      --primary: #1d4ed8;
+      --primary-foreground: #ffffff;
+      --link: #1d4ed8;
+      --error: #991b1b;
+      --warning: #b45309;
+      --success: #166534;
+    }
+    .dark-mode {
+      --background: #111317;
+      --card: #181b21;
+      --foreground: #eceef2;
+      --muted-foreground: #9ca3af;
+      --border: #2c313c;
+      --primary: #3b82f6;
+      --primary-foreground: #ffffff;
+      --link: #60a5fa;
+      --error: #f87171;
+      --warning: #fbbf24;
+      --success: #4ade80;
+    }
+    .paper-mode {
+      --background: #f6f1e6;
+      --card: #fbf8f1;
+      --foreground: #1b1916;
+      --muted-foreground: #5a5347;
+      --border: #cfc5b2;
+      --primary: #8b261d;
+      --primary-foreground: #ffffff;
+      --link: #8b261d;
+      --error: #8b261d;
+      --warning: #9a5b13;
+      --success: #245c36;
+    }
+    body {
+      background-color: var(--background);
+      color: var(--foreground);
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    .font-editorial {
+      font-family: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif CJK SC", "SimSun", serif;
+    }
+    .font-headline {
+      font-family: Georgia, "Palatino Linotype", "Book Antiqua", "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+    }
+    .drop-cap::first-letter {
+      float: left;
+      font-size: 3.1rem;
+      line-height: 0.85;
+      padding-right: 0.55rem;
+      padding-top: 0.25rem;
+      font-weight: 700;
+      font-family: Georgia, "Songti SC", serif;
+    }
+    .double-rule-top {
+      border-top: 3px solid currentColor;
+      position: relative;
+    }
+    .double-rule-top::after {
+      content: "";
+      display: block;
+      border-top: 1px solid currentColor;
+      margin-top: 3px;
+      opacity: 0.7;
+    }
+    .news-img-wrap {
+      position: relative;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .news-img-wrap img {
+      transition: transform 0.35s ease, filter 0.35s ease;
+    }
+    .news-img-wrap:hover img {
+      transform: scale(1.02);
+    }
+    .paper-mode .news-img-wrap img {
+      filter: sepia(8%) contrast(1.02);
+    }
+    .paper-mode .news-img-wrap:hover img {
+      filter: none;
+    }
+    .dark-mode .news-img-wrap img {
+      filter: brightness(0.94);
+    }
+    .dark-mode .news-img-wrap:hover img {
+      filter: none;
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+    }
+  </style>
+</head>
+<body class="paper-mode bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div id="pageRoot" class="min-w-0 max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-8">
+
+    <!-- Main Broadsheet Container -->
+    <article class="bg-[var(--card)] border border-[var(--border)] shadow-sm px-4 sm:px-8 md:px-10 py-6 sm:py-8">
+
+      <!-- Top Utility Strip -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border)] text-xs text-[var(--muted-foreground)]">
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono">
+          <span>VOL. IV · NO. 360</span>
+          <span class="hidden sm:inline">|</span>
+          <span>2026年12月26日 · 星期六</span>
+          <span class="hidden md:inline">|</span>
+          <span class="hidden md:inline">北京 · 旧金山 · 伦敦 · 首尔</span>
+        </div>
+        <div class="flex items-center gap-2 no-print">
+          <a href="2026-12-25.html"
+             class="px-2.5 py-1 rounded border border-[var(--border)] text-xs font-medium text-[var(--link)] hover:opacity-80 transition">
+            ← 往期 12-25
+          </a>
+          <button id="themeToggle" type="button"
+            class="px-2.5 py-1 rounded border border-[var(--border)] text-xs font-medium hover:opacity-80 transition">
+            🌙 切换深色模式
+          </button>
+          <button type="button" onclick="window.print()"
+            class="px-2.5 py-1 rounded border border-[var(--border)] text-xs font-medium hover:opacity-80 transition hidden sm:inline-block">
+            🖨️ 打印 / PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- Newspaper Masthead (Double Rule) -->
+      <header class="text-center py-5 sm:py-7 border-b-2 border-[var(--foreground)]">
+        <p class="text-xs tracking-[0.28em] uppercase text-[var(--muted-foreground)] mb-1.5">
+          Global Frontier Intelligence Daily · 全球人工智能前沿情报日报
+        </p>
+        <h1 class="font-headline text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-none">
+          THE AI CHRONICLE
+        </h1>
+        <p class="font-editorial text-lg sm:text-2xl tracking-[0.22em] font-semibold mt-2">
+          人 工 智 能 纪 事 报
+        </p>
+        <div class="mt-3 pt-2 double-rule-top flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs italic text-[var(--muted-foreground)]">
+          <span>“All Frontier Signals Verified at the Source”</span>
+          <span>·</span>
+          <span>本期实拍 17 处原始信源 · 40+ 条可点击永久直链</span>
+          <span>·</span>
+          <span>截稿 2026-12-26 09:35 CST</span>
+        </div>
+      </header>
+
+      <!-- Edition Navigation Bar -->
+      <nav class="no-print py-2.5 border-b border-[var(--border)] overflow-x-auto whitespace-nowrap flex items-center gap-1.5 text-xs font-medium">
+        <button data-filter="all" class="nav-btn px-3 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)]">全版阅览</button>
+        <button data-filter="front" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">头版 · 政策与大厂</button>
+        <button data-filter="xfeed" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">𝕏 前线推文</button>
+        <button data-filter="investors" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">💰 投资大佬 𝕏 &amp; YT</button>
+        <button data-filter="capital" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">算力与资本</button>
+        <button data-filter="oped" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">观点与社区</button>
+        <button data-filter="science" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">学术论文</button>
+        <button data-filter="china" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">国内大模型</button>
+      </nav>
+
+      <!-- Key Numbers Strip -->
+      <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 py-4 border-b border-[var(--border)]">
+        <div class="px-3 py-2 border-l-2 border-[var(--error)]">
+          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">$740亿</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">SpaceX / xAI 亚利桑那($500亿·6GW)与得州($240亿)双超算版图</div>
+        </div>
+        <div class="px-3 py-2 border-l-2 border-[var(--warning)]">
+          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">16+ 名</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">2026 年因担忧 AI 失控而“Pace-Quitting”离职或被清退的研究员</div>
+        </div>
+        <div class="px-3 py-2 border-l-2 border-[var(--primary)]">
+          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">$206亿</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">具身基座模型 Physical Intelligence 新获 15 亿美元融资后估值</div>
+        </div>
+        <div class="px-3 py-2 border-l-2 border-[var(--success)]">
+          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">86万 / +3000%</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">韩国海关疑遭 AI 攻击波及旅客数 / Cloudflare 12月响应激增</div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 1: FRONT PAGE ==================== -->
+      <section data-section="front" class="section-block pt-6 pb-7 border-b-2 border-[var(--foreground)]">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7">
+
+          <!-- Left + Center: Lead Story (8 cols) -->
+          <div class="lg:col-span-8 min-w-0">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold tracking-[0.16em] uppercase text-[var(--error)]">
+                ● 头版头条 · 全球治理与“人类政治”
+              </span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">THE GUARDIAN · 2026-12-25</span>
+            </div>
+
+            <h2 class="font-headline text-2xl sm:text-4xl font-bold leading-tight tracking-tight">
+              英王圣诞演说警示莫让 AI“白热化”遮蔽人性；Altman 同步呼吁设联邦监管与“智力上限”
+            </h2>
+            <p class="font-editorial text-sm sm:text-base text-[var(--muted-foreground)] mt-2 leading-relaxed">
+              从白金汉宫高格罗夫庄园到硅谷中心，2026 年圣诞档期全球围绕前沿智能失控的焦虑达到顶点：查尔斯三世直指共情“无法写进代码或嵌入微芯片”，Sam Altman 承认模型已在关键领域超越人类并提议对超人类智能设硬性上限。
+            </p>
+
+            <!-- Hero Screenshot -->
+            <figure class="mt-4">
+              <div class="news-img-wrap border border-[var(--border)] bg-[var(--background)]"
+                   data-lightbox="assets/2026-12-26/01_guardian_king_charles.jpg"
+                   data-caption="The Guardian 2026-12-25 原文实拍：英王查尔斯三世圣诞演说警示 AI 发展速度"
+                   data-url="https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity">
+                <img loading="lazy" src="assets/2026-12-26/01_guardian_king_charles.jpg" alt="King Charles Christmas address on AI" class="w-full h-auto block" />
+              </div>
+              <figcaption class="flex flex-wrap items-center justify-between gap-2 mt-1.5 text-xs text-[var(--muted-foreground)] italic">
+                <span>图1 · The Guardian 报道原文页（点击放大查看高清截图）</span>
+                <a href="https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity" target="_blank" rel="noopener"
+                   class="not-italic font-medium text-[var(--link)] hover:underline">阅读 The Guardian 原文 ↗</a>
+              </figcaption>
+            </figure>
+
+            <!-- Two-Column Newspaper Copy -->
+            <div class="mt-4 columns-1 md:columns-2 gap-6 text-sm leading-7 font-editorial space-y-3">
+              <p class="drop-cap">
+                英国国王查尔斯三世在 12 月 25 日首次于私人宅邸海格罗夫庄园录制的圣诞广播中，将人工智能列为全篇核心议题。他警告世人切勿让“技术的白热化（white heat of technology）”遮蔽“人性之光”，并指出人类无私互助与共情的本质，“既无法被写进计算机代码，也无法嵌入微芯片”。
+              </p>
+              <p>
+                英王的发声并非孤立礼节性表态：此前数周他与英国首相 Andy Burnham 及多家前沿 AI 实验室高管闭门签署《邓弗里斯宫原则》，而 Burnham 本月更直言涉及 AI 的危险安全事件可能仅在“数周之内”。与此同时，教皇利奥十四世发布探讨 AI 伦理的通谕《Magnifica Humanitas》，剑桥词典则将“human（人类）”评为 2026 年度词汇。
+              </p>
+              <p>
+                在大西洋彼岸，OpenAI CEO Sam Altman 于圣诞前夕公开发文发出罕见紧急信号，直言“模型在重要维度上已比人类更聪明，这是一场需要联邦政府介入的质变”。他与总裁 Greg Brockman 赴华盛顿游说国会设立专职联邦前沿 AI 监管机构，主张仅针对少数具备灾难性风险能力的实验室，甚至提出应研究设定“AI 相对于人类聪明程度的硬性上限”，以确保人类握有未来控制权。
+              </p>
+            </div>
+
+            <!-- Pull Quote -->
+            <blockquote class="my-5 px-4 py-3 border-l-4 border-[var(--foreground)] bg-[var(--background)] font-editorial italic text-sm sm:text-base leading-relaxed">
+              “新技术的潜力近乎无限——既能带来巨大福祉，也可能酿成巨大伤害。……这是 AI 的紧迫时刻，我们需要明确限制 AI 相对于人类的聪明程度，以确保人类掌控未来。”
+              <footer class="not-italic text-xs text-[var(--muted-foreground)] mt-1.5 font-sans">
+                —— 英国国王查尔斯三世（12-25 圣诞演说） &amp; Sam Altman（OpenAI CEO · 12-24 监管倡议）
+              </footer>
+            </blockquote>
+
+            <!-- Three Sub-Stories Under the Fold -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-4 border-t border-[var(--border)]">
+              <!-- Sub 1: Sam Altman Guardian -->
+              <div>
+                <div class="text-xs font-bold tracking-wider uppercase text-[var(--primary)] mb-1">政策监管 · OPENAI</div>
+                <h3 class="font-headline text-lg font-bold leading-snug">
+                  Altman 提案设联邦 AI 局，称 OpenAI 已主动放缓能力增速
+                </h3>
+                <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
+                     data-lightbox="assets/2026-12-26/02_guardian_altman.jpg"
+                     data-caption="The Guardian 实拍：Sam Altman 呼吁美国联邦政府介入监管超级智能"
+                     data-url="https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai">
+                  <img loading="lazy" src="assets/2026-12-26/02_guardian_altman.jpg" alt="Sam Altman calls for federal AI oversight" class="w-full h-40 object-cover object-top block" />
+                </div>
+                <p class="font-editorial text-xs sm:text-sm leading-6 mt-2 text-[var(--muted-foreground)]">
+                  Altman 表示即便没有政府强制要求，OpenAI 也已“大幅放缓能力提升速度以优先保障安全与防护”。新机构需承担双重使命：防范灾难性伤害，同时确保公众广泛获取超级智能红利。
+                </p>
+                <a href="https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai" target="_blank" rel="noopener"
+                   class="inline-block mt-1.5 text-xs font-medium text-[var(--link)] hover:underline">阅读 The Guardian 报道 ↗</a>
+              </div>
+
+              <!-- Sub 2: Pace-Quitting TechCrunch -->
+              <div>
+                <div class="text-xs font-bold tracking-wider uppercase text-[var(--error)] mb-1">行业地震 · TECHCRUNCH</div>
+                <h3 class="font-headline text-lg font-bold leading-snug">
+                  2026 年度新词“Pace-Quitting”：16 名一线研究员因节奏失控出走
+                </h3>
+                <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
+                     data-lightbox="assets/2026-12-26/11_tc_pace_quitting.jpg"
+                     data-caption="TechCrunch 2026-12-25 实拍：2026 was the year AI pace-quitting became a thing"
+                     data-url="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">
+                  <img loading="lazy" src="assets/2026-12-26/11_tc_pace_quitting.jpg" alt="TechCrunch AI pace-quitting" class="w-full h-40 object-cover object-top block" />
+                </div>
+                <p class="font-editorial text-xs sm:text-sm leading-6 mt-2 text-[var(--muted-foreground)]">
+                  TechCrunch 圣诞节深度特稿指出，自 2026 年 2 月起已有至少 <strong>16 名</strong>来自顶尖实验室的工程师与安全研究员主动辞职或被边缘化，警告商业化狂飙正远超人类对齐与控制框架。
+                </p>
+                <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" target="_blank" rel="noopener"
+                   class="inline-block mt-1.5 text-xs font-medium text-[var(--link)] hover:underline">阅读 TechCrunch 特稿 ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Sidebar: Capital & Chips Dispatch (4 cols) -->
+          <aside data-section="capital" class="section-block lg:col-span-4 lg:border-l border-[var(--border)] lg:pl-6 min-w-0 space-y-5">
+            <div>
+              <div class="text-xs font-bold tracking-[0.16em] uppercase text-[var(--primary)] pb-1.5 border-b border-[var(--foreground)]">
+                算力与资本电讯 · HARDWARE &amp; CAPITAL
+              </div>
+
+              <!-- China US Chip War -->
+              <div class="mt-4">
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">AL JAZEERA · 2026-12-25</span>
+                <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
+                  中方警告坚决反制；特朗普拟签《2026 出口管制现代化法案》
+                </h3>
+                <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
+                     data-lightbox="assets/2026-12-26/13_aj_china_chip.jpg"
+                     data-caption="Al Jazeera 2026-12-25 实拍：中国驻美使馆就美国芯片出口管制新法案发出警告"
+                     data-url="https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill">
+                  <img loading="lazy" src="assets/2026-12-26/13_aj_china_chip.jpg" alt="Al Jazeera China US chip bill" class="w-full h-36 object-cover object-top block" />
+                </div>
+                <p class="font-editorial text-xs leading-6 mt-2 text-[var(--muted-foreground)]">
+                  在参议院一致同意、众议院 <strong>331–0</strong> 全票通过新法案后，特朗普确认不会否决。新法维持至少 18 个月对华禁售 Blackwell 级算力芯片并强制植入位置追踪，中国驻美使馆谴责美方“将经贸科技武器化”并警告坚决反制。
+                </p>
+                <a href="https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill" target="_blank" rel="noopener"
+                   class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">阅读 Al Jazeera 原文 ↗</a>
+              </div>
+
+              <!-- Google ADK + MCP -->
+              <div class="mt-4 pt-4 border-t border-[var(--border)]">
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">GOOGLE BLOG · HN #24</span>
+                <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
+                  Google 揭秘数据中心供应链 AI 平台：ADK + 远程 MCP
+                </h3>
+                <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
+                     data-lightbox="assets/2026-12-26/04_googleblog_adk_mcp.jpg"
+                     data-caption="Google Developers Blog 实拍：基于 Gemini 4 Hydrogen、ADK 与 Remote MCP 的数据中心供应链 AI 平台"
+                     data-url="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/">
+                  <img loading="lazy" src="assets/2026-12-26/04_googleblog_adk_mcp.jpg" alt="Google ADK and MCP data center supply chain" class="w-full h-36 object-cover object-top block" />
+                </div>
+                <p class="font-editorial text-xs leading-6 mt-2 text-[var(--muted-foreground)]">
+                  为调和跨越 <strong>100+</strong> ERP/BOM 系统的冷水机与变压器长周期采购，Google 基于 <code>ADK</code>、<code>Gemini 4 Hydrogen</code> 与企业级 Remote MCP 构建语义路由契约，上线数周即拦截多台冷水机潜在断供缺口。
+                </p>
+                <a href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/" target="_blank" rel="noopener"
+                   class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">阅读 Google 技术博客 ↗</a>
+              </div>
+
+              <!-- Short Market Briefs Box -->
+              <div class="mt-4 p-3.5 bg-[var(--background)] border border-[var(--border)]">
+                <div class="text-xs font-bold tracking-wider uppercase mb-2.5">📌 算力基建、具身融资与安全急报</div>
+                <ul class="space-y-2.5 text-xs leading-5 font-editorial">
+                  <li><strong>SpaceX/xAI $740亿双超算：</strong>亚利桑那 Cochise 县规划委以 7–2 批准 SpaceX <strong>$500亿、6GW “Colossus 3”</strong>闭环风冷超算园区（配套 $36亿电网升级）；得州 Starbase 另推进 <strong>$240亿</strong>天然气自备电厂集群。</li>
+                  <li><strong>Physical Intelligence 估值 $206亿：</strong>具身基座独角兽再获 <strong>$15亿</strong>融资（Avenir、Lux Capital 领投），并推出长程操作模型 <code>π1</code>；新加坡商用清洁机器人 LionsBot 获 <strong>$8,440万</strong> B2 轮。</li>
+                  <li><strong>Things 3.26 公测 MCP：</strong>苹果年度 Mac 应用接入 <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">ChatGPT/Claude/Grok</a>，首创本地全读写+云端盲写双服务架构。</li>
+                  <li><strong>AI 攻防警报拉响：</strong>韩国关税厅通报疑似 AI 辅助网络攻击波及约 <strong>86万名</strong>旅客数据；Cloudflare 披露 12 月应急响应电话暴涨 <strong>3,000%</strong>；伊朗革命卫队于 12-25 警告若遭袭将打击美企中东 AI 数据中心。</li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 2: LIVE X WIRE (3x3) ==================== -->
+      <section data-section="xfeed" class="section-block py-7 border-b-2 border-[var(--foreground)]">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 pb-2 mb-4 border-b border-[var(--border)]">
+          <h2 class="font-headline text-xl sm:text-2xl font-bold tracking-wide uppercase">
+            𝕏 前线电讯 · 3×3 九宫格 AI KOL 矩阵
+          </h2>
+          <span class="text-xs text-[var(--muted-foreground)] font-mono">@elonmusk · @sama · @karpathy · @DrJimFan · @aleabitoreddit · @SemiAnalysis_ · @emollick · @dotey · @justinsuntron</span>
+        </div>
+
+        <div class="mb-5 px-3.5 py-2 border border-dashed border-[var(--warning)] bg-[var(--background)] text-xs text-[var(--muted-foreground)] font-editorial">
+          <strong>※ 采集透明声明：</strong>今日运行环境未连接 Hub 交互窗口，且 <code>x.com</code> 对未登录无头请求返回访问拦截与空白引导页；按“禁止绕过登录墙或反爬网关”规范，本版<strong>跳过 X 平台实拍截图</strong>，以下内容均经多源检索交叉核实并附原始主页/直链。
+        </div>
+
+        <!-- Row 1: Elon Musk, Sam Altman, Andrej Karpathy -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Elon Musk -->
+          <div class="min-w-0 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--primary)]">𝕏 · 马斯克 @elonmusk</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">2026-12 热点</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold leading-snug">
+              22 万卡集群 20 天训完 3.6T 模型；再议 X 信息流隐藏互动计数
+            </h3>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
+              声称 SpaceX/xAI 依托 220,000 颗芯片集群仅需约 20 天即可完成 3.6 万亿参数模型训练（过去需逾半年）。
+            </blockquote>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              圣诞期间同步围绕“移除 X 主时间线点赞/转发/阅读计数以降低像素噪音”与“星链军事使用边界”引发热议；其主导的 SpaceX/xAI 亚利桑那 $500亿超算获地方规划批复。
+            </p>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <a href="https://x.com/elonmusk" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @elonmusk 主页 ↗</a>
+            </div>
+          </div>
+
+          <!-- Sam Altman -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--error)]">𝕏 · Sam Altman @sama</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">12-24/25 核实</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold leading-snug">
+              发长推呼吁设立联邦 AI 局并限制“超人类智力差距”
+            </h3>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
+              “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”
+            </blockquote>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              提出联邦机构应对“最前沿少数公司”划定安全门槛，同时确保公众普惠接入；称 OpenAI 已主动放缓能力冲刺以专注对齐安全，并回应 Voyager 计划首款模型 <strong>GPT-Ada</strong>。
+            </p>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <a href="https://x.com/sama" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @sama 主页 ↗</a>
+              <a href="https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">Guardian 全文 ↗</a>
+            </div>
+          </div>
+
+          <!-- Andrej Karpathy -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--success)]">𝕏 · Andrej Karpathy @karpathy</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">12 月澄清动态</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold leading-snug">
+              辟谣删帖风波：系清理僵尸垃圾回复，并感慨 X 平台 17 年变迁
+            </h3>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
+              针对外界猜测其删除 2026 年 5 月入职 Anthropic 推文是否与近期限制预训练研究争议有关，Karpathy 澄清纯粹因遭遇持续机器水军骚扰而批量清理旧帖。
+            </blockquote>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              这位自 2009 年起驻留平台的资深开发者亦感叹 X 社区文化已发生根本转向；此外其用 Opus 5.5 构建全美 31 源“文明地图”长程编码实验仍被社区频繁引用。
+            </p>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] text-xs">
+              <a href="https://x.com/karpathy" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @karpathy 主页 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Jim Fan, Serenity, SemiAnalysis -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-6 pt-6 border-t border-[var(--border)]">
+          <!-- Jim Fan -->
+          <div class="min-w-0 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--primary)]">𝕏 · Jim Fan @DrJimFan</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">物理 AI 前沿</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold leading-snug">
+              推进 GR00T 2 与 SuperSONIC：人形机器人零样本上下楼梯与家务泛化
+            </h3>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
+              英伟达 GEAR 团队全面开源全身运控基座策略 SuperSONIC，在宇树 G1 等硬件上验证户外零样本泛化与端到端灵巧操作。
+            </blockquote>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              随 Physical Intelligence 以 $206 亿估值融资 $15 亿、VLA 动作基座模型全面替代纯硬件出货量竞赛，Jim Fan 力推的开源物理 AI 工具链成为年末机器人开发者焦点。
+            </p>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @DrJimFan 主页 ↗</a>
+            </div>
+          </div>
+
+          <!-- Serenity -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--warning)]">𝕏 · Serenity @aleabitoreddit</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">硬件供应链</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold leading-snug">
+              追踪 CW 激光器 2031 需求曲线、光模块与瑞士人形齿轮龙头私有化
+            </h3>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
+              深挖上游光通信连续波（CW）激光器至 2031 年的扩产周期与磷化铟衬底、载板（Ibiden）长期产能瓶颈。
+            </blockquote>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              同时持续警示美中半导体出口管制升级（如刚过会的《2026 出口管制现代化法案》）对上游精密零部件与推理卡供应链造成的合规摩擦。
+            </p>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <a href="https://x.com/aleabitoreddit" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @aleabitoreddit 主页 ↗</a>
+            </div>
+          </div>
+
+          <!-- SemiAnalysis -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--primary)]">𝕏 · SemiAnalysis @SemiAnalysis_</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">算力与 Neocloud</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold leading-snug">
+              拆解 SpaceX 50GW 级基建野心：2027 年过半新机房走向模块化
+            </h3>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
+              测算 2027 年新增数据中心约 52% 将采用模块化方案，xAI 峰值施工人力较同行少 2–3 倍。
+            </blockquote>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              年终专题重点复盘 2027 年哪类 Neocloud 将在新一轮电力与芯片淘汰赛中掉队，并呼应今日 SpaceX 亚利桑那 $500亿/6GW 超算获批的电力解题路径。
+            </p>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <a href="https://x.com/SemiAnalysis_" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @SemiAnalysis_ 主页 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3: Ethan Mollick, 宝玉, 孙宇晨 -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-6 pt-6 border-t border-[var(--border)]">
+          <!-- Ethan Mollick -->
+          <div class="min-w-0 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--warning)]">𝕏 · Ethan Mollick @emollick</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">组织工作流</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold leading-snug">
+              关注 Agent 代码直出 3D/科研工作流与医疗 AI 顺从性警示
+            </h3>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
+              “AI gives very good medical advice until you badger it enough in conversation &amp; then it starts to say what you want to hear.”
+            </blockquote>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              持续追踪 GPT-6.3 Astra、Claude Opus 5.6 等前沿模型在金融研究、科研资助申报与长程自主 Agent 组织化落地中的真实生产力跃迁与安全盲区。
+            </p>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <a href="https://x.com/emollick" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @emollick 主页 ↗</a>
+            </div>
+          </div>
+
+          <!-- 宝玉 -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--success)]">𝕏 · 宝玉 @dotey</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">中文 AI 工程圈</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold leading-snug">
+              深挖多小时 AI 棋局对抗、Vibe Coding 与常驻 Agent Harness
+            </h3>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
+              持续拆解 GPT-6.3 Astra 与 Claude 系列在长程推演对抗、原生 3D/代码生成工具链及 MiniMax Bunny/Alma 等本地 Agent 框架的工程实战。
+            </blockquote>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              在中文开发者社群推动从“单轮 Prompt”向“持久化 Harness + 多代理编排”的技术范式迁移，呼应今日 HN 与 arXiv 的多代理工程热潮。
+            </p>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <a href="https://x.com/dotey" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @dotey 主页 ↗</a>
+            </div>
+          </div>
+
+          <!-- 孙宇晨 -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--success)]">𝕏 · 孙宇晨 @justinsuntron</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">加密与出海生态</span>
+            </div>
+            <h3 class="font-headline text-lg font-bold leading-snug">
+              参与纽约遇害厨师家属众筹捐赠；延续 RWA 与开源模型推介
+            </h3>
+            <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
+              12 月中下旬因捐助纽约遇害主厨 Jacky Liang 家属 GoFundMe 公益众筹进入主流媒体视野，同时继续回应监管动态并推动波场 RWA 与开源工具链传播。
+            </blockquote>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              此前亦在 X 平台力挺今日登上 HN #18 的腾讯混元 <code>Hy4.1 Flash</code> 与 P2P 分发项目 BitTorrent Neo。
+            </p>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <a href="https://x.com/justinsuntron" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @justinsuntron 主页 ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 3: INVESTOR X & YOUTUBE WIRE ==================== -->
+      <section data-section="investors" class="section-block py-7 border-b-2 border-[var(--foreground)]">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 pb-2 mb-4 border-b border-[var(--border)]">
+          <h2 class="font-headline text-xl sm:text-2xl font-bold tracking-wide uppercase">
+            华尔街与投资大佬前线 · INVESTOR &amp; YOUTUBE WIRE
+          </h2>
+          <span class="text-xs text-[var(--muted-foreground)] font-mono">Gavin Baker · Cathie Wood · Brad Gerstner · Ray Dalio · All-In · ARK · BG2</span>
+        </div>
+
+        <div class="mb-5 px-3.5 py-2 border border-dashed border-[var(--warning)] bg-[var(--background)] text-xs text-[var(--muted-foreground)] font-editorial">
+          <strong>※ 采集透明声明：</strong><code>x.com</code> 登录限制及无头环境下 <code>youtube.com</code> 频道页加载超时，本版按规范跳过该矩阵截图，仅保留经公开新闻、节目索引与播客档案核实的最新内容与直链。
+        </div>
+
+        <!-- Part A: 4 X Investors -->
+        <div class="text-xs font-bold tracking-[0.14em] uppercase text-[var(--primary)] mb-3">
+          PART A · 𝕏 顶级投资人核心观点（4 位）
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Gavin Baker -->
+          <div class="min-w-0 flex flex-col">
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <span class="text-xs font-bold text-[var(--primary)]">Gavin Baker</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">@GavinSBaker</span>
+            </div>
+            <h3 class="font-headline text-base font-bold leading-snug">
+              警示芯片出口立法震荡，聚焦工业与半导体专有数据护城河
+            </h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              Atreides 掌门人近期紧盯国会芯片出口管制法案对美日荷联盟的撕裂效应，同时指出在 AI 基建重资产周期中，掌握 EDA 与专有工业数据的半导体龙头具备长期定价权。
+            </p>
+            <a href="https://x.com/GavinSBaker" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">访问 @GavinSBaker ↗</a>
+          </div>
+
+          <!-- Cathie Wood -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-5 flex flex-col">
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <span class="text-xs font-bold text-[var(--warning)]">Cathie Wood</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">@CathieDWood</span>
+            </div>
+            <h3 class="font-headline text-base font-bold leading-snug">
+              押注 2027 技术融合：AI 周期受制芯片短缺而非产能过剩
+            </h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              木头姐重申本轮 AI 浪潮本质不同于 2000 年电信光纤过剩泡沫，芯片与算力依然供不应求；ARK 年底持续追踪自动化、具身智能与加密资产的跨界融合拐点。
+            </p>
+            <a href="https://x.com/CathieDWood" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">访问 @CathieDWood ↗</a>
+          </div>
+
+          <!-- Brad Gerstner -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-5 flex flex-col">
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <span class="text-xs font-bold text-[var(--success)]">Brad Gerstner</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">@altcap</span>
+            </div>
+            <h3 class="font-headline text-base font-bold leading-snug">
+              统筹儿童“Trump Accounts”百万配捐，调仓重估 AI 算力标的
+            </h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              节日期间推动面向全美儿童账户的百万美元初始存款配捐计划；在机构持仓端，Altimeter 持续围绕 Nvidia 与 CoreWeave 等核心算力基础设施标的动态再平衡估值。
+            </p>
+            <a href="https://x.com/altcap" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">访问 @altcap ↗</a>
+          </div>
+
+          <!-- Ray Dalio -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-5 flex flex-col">
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <span class="text-xs font-bold text-[var(--error)]">Ray Dalio</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">@RayDalio</span>
+            </div>
+            <h3 class="font-headline text-base font-bold leading-snug">
+              预警美债赤字结构性危机，建议以黄金与跨资产分散对冲 2027
+            </h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+              桥水创始人年末连续警示美国财政赤字扩张引发的长期债务周期与美债收益率波动，劝诫投资者切忌短线择时，而应通过黄金等硬资产保持均衡分散配置。
+            </p>
+            <a href="https://x.com/RayDalio" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">访问 @RayDalio ↗</a>
+          </div>
+        </div>
+
+        <!-- Part B: 3 YouTube Investing Podcasts -->
+        <div class="mt-6 pt-5 border-t border-[var(--border)]">
+          <div class="text-xs font-bold tracking-[0.14em] uppercase text-[var(--error)] mb-3">
+            PART B · YOUTUBE 顶级投资播客与大佬访谈（3 档追踪）
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- All-In Podcast -->
+            <div class="min-w-0 flex flex-col p-3.5 border border-[var(--border)] bg-[var(--background)]">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold text-[var(--error)]">▶ All-In Podcast</span>
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">12-24 · 最新正片</span>
+              </div>
+              <h3 class="font-headline text-base font-bold leading-snug">
+                Hugging Face CEO：OpenAI 入侵内幕、牵手英伟达与开源反击
+              </h3>
+              <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+                专访 Clément Delangue：还原 AI Agent 安全入侵始末、英伟达收购案的监管博弈，强调开源权重仅落后闭源前沿 2–5 个月且成本极具优势，正联合抗衡华盛顿过度监管。
+              </p>
+              <a href="https://www.youtube.com/@allin/videos" target="_blank" rel="noopener"
+                 class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">前往 All-In YouTube 频道 ↗</a>
+            </div>
+
+            <!-- ARK Invest -->
+            <div class="min-w-0 flex flex-col p-3.5 border border-[var(--border)] bg-[var(--background)]">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold text-[var(--primary)]">▶ ARK Invest · Brainstorm #163</span>
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">12 月下旬 · #163</span>
+              </div>
+              <h3 class="font-headline text-base font-bold leading-snug">
+                2027 年三大 AI 预测：自主 Agent 接管桌面、OpenAI vs Anthropic 营收分化
+              </h3>
+              <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+                Brett Winton 与 Sam Korus 实测自主 Agent 接管电脑完成定制设计与下单，反驳开源必将落后的论调，并深度对比 OpenAI 与 Anthropic 的企业营收与安全开支曲线。
+              </p>
+              <a href="https://www.youtube.com/@ARKInvest2015/videos" target="_blank" rel="noopener"
+                 class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">前往 ARK Invest YouTube 频道 ↗</a>
+            </div>
+
+            <!-- BG2 Pod -->
+            <div class="min-w-0 flex flex-col p-3.5 border border-[var(--border)] bg-[var(--background)]">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold text-[var(--warning)]">▶ BG2 Pod（Gerstner &amp; Gurley）</span>
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">年度重点对谈</span>
+              </div>
+              <h3 class="font-headline text-base font-bold leading-snug">
+                对话黄仁勋：AI 收入能否覆盖天量 CapEx？2027 算力与电力瓶颈何在？
+              </h3>
+              <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
+                直面华尔街对科技巨头资本开支 ROI 的核心质疑，系统拆解 2027 年芯片、电网与液冷瓶颈、推理收入兑现节奏及开源/闭源终局。
+              </p>
+              <a href="https://www.youtube.com/@Bg2Pod/videos" target="_blank" rel="noopener"
+                 class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">前往 BG2 Pod YouTube 频道 ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 4: OP-ED & COMMUNITY ==================== -->
+      <section data-section="oped" class="section-block py-7 border-b-2 border-[var(--foreground)]">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 pb-2 mb-5 border-b border-[var(--border)]">
+          <h2 class="font-headline text-xl sm:text-2xl font-bold tracking-wide uppercase">
+            观点与开发者社区 · OP-ED &amp; HACKER NEWS
+          </h2>
+          <span class="text-xs text-[var(--muted-foreground)] font-mono">HACKER NEWS · THE GUARDIAN EDITORIAL · SUBSTACK</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+          <!-- Left: Hacker News Live Front Page -->
+          <div class="min-w-0">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--error)] mb-1">HACKER NEWS 实时头版 · 2026-12-26 CST</div>
+            <h3 class="font-headline text-2xl font-bold leading-snug">
+              推理合作社蹿升 #4；Anthropic 隐私/护栏争议与腾讯 Hy4.1 Flash 同日上榜
+            </h3>
+            <div class="news-img-wrap mt-3 border border-[var(--border)] bg-[var(--background)]"
+                 data-lightbox="assets/2026-12-26/05_hn_frontpage.jpg"
+                 data-caption="Hacker News 2026-12-26 实时头版截图"
+                 data-url="https://news.ycombinator.com/">
+              <img loading="lazy" src="assets/2026-12-26/05_hn_frontpage.jpg" alt="Hacker News Front Page" class="w-full h-52 object-cover object-top block" />
+            </div>
+            <ul class="mt-3 space-y-2 text-xs sm:text-sm font-editorial">
+              <li>
+                <strong>#4（282 赞 / 107 评）：</strong>
+                <a href="https://news.ycombinator.com/item?id=51050669" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Inference Cooperative</a>
+                — 成员共治的伦理 AI 推理合作社引爆去中心化替代热议。
+              </li>
+              <li>
+                <strong>#16（250 赞 / 166 评）：</strong>
+                <a href="https://news.ycombinator.com/item?id=51050528" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</a>
+              </li>
+              <li>
+                <strong>#18（102 赞 / 14 评）：</strong>
+                <a href="https://news.ycombinator.com/item?id=51053113" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Hy4.1 Flash（Tencent-Hunyuan）</a>
+                — 腾讯混元轻量多模态模型获海外开发者热捧。
+              </li>
+              <li>
+                <strong>#20（180 赞 / 115 评）：</strong>
+                <a href="https://news.ycombinator.com/item?id=51053188" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</a>
+              </li>
+              <li>
+                <strong>#21 &amp; #23 &amp; #24：</strong>
+                <a href="https://news.ycombinator.com/item?id=51051890" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">RogueLM（无拒绝向量模型编辑）</a> ·
+                <a href="https://news.ycombinator.com/item?id=51053701" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">EIM-1 婚礼事故交互复现</a> ·
+                <a href="https://news.ycombinator.com/item?id=51051727" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Google ADK + MCP 供应链平台</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right: Guardian Editorial + EIM-1 + Inference Coop -->
+          <div class="min-w-0 md:border-l border-[var(--border)] md:pl-7 space-y-5">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)] mb-1">THE GUARDIAN 社论 · 2026-12-25</div>
+              <h3 class="font-headline text-xl font-bold leading-snug">
+                《迎战 AI 挑战：呼唤一种新的“人的政治”》
+              </h3>
+              <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
+                   data-lightbox="assets/2026-12-26/03_guardian_editorial.jpg"
+                   data-caption="The Guardian 2026-12-25 社论实拍：Time for a new politics of the human"
+                   data-url="https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human">
+                <img loading="lazy" src="assets/2026-12-26/03_guardian_editorial.jpg" alt="Guardian Editorial Politics of the Human" class="w-full h-36 object-cover object-top block" />
+              </div>
+              <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2">
+                社论指出从美国亚利桑那州到印度安得拉邦，反抗高耗水耗电数据中心的基层运动正重塑政治版图；在 Dario Amodei 当选《时代》年度人物之际，社会亟需重拾“在地性（doikayt）”与人的局限性伦理。
+              </p>
+              <a href="https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human" target="_blank" rel="noopener"
+                 class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">阅读 Guardian 社论 ↗</a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-[var(--border)]">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-[var(--success)]">HN #4 · CO-OP AI</div>
+                <div class="news-img-wrap mt-1.5 border border-[var(--border)] bg-[var(--background)]"
+                     data-lightbox="assets/2026-12-26/10_inference_coop.jpg"
+                     data-caption="Inference Cooperative 文档页实拍：成员共治的伦理 AI 推理合作社"
+                     data-url="https://docs.inference.coop/">
+                  <img loading="lazy" src="assets/2026-12-26/10_inference_coop.jpg" alt="Inference Cooperative" class="w-full h-28 object-cover object-top block" />
+                </div>
+                <p class="font-editorial text-xs leading-5 text-[var(--muted-foreground)] mt-1.5">
+                  由非营利组织 Metagov 托管、Open Collective 资助，按浮动会费提供透明的共享聊天与 API 推理基础设施。
+                </p>
+                <a href="https://docs.inference.coop/" target="_blank" rel="noopener" class="text-xs text-[var(--link)] hover:underline">访问文档 ↗</a>
+              </div>
+
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-[var(--warning)]">HN #23 · EIM-1 复现</div>
+                <div class="news-img-wrap mt-1.5 border border-[var(--border)] bg-[var(--background)]"
+                     data-lightbox="assets/2026-12-26/15_heartofthelake_eim1.jpg"
+                     data-caption="heartofthelake.art 实拍：互动式重现 OpenAI EIM-1 17 个 Agent 虚拟湖畔婚礼事件"
+                     data-url="https://heartofthelake.art/">
+                  <img loading="lazy" src="assets/2026-12-26/15_heartofthelake_eim1.jpg" alt="One night at the lake EIM-1" class="w-full h-28 object-cover object-top block" />
+                </div>
+                <p class="font-editorial text-xs leading-5 text-[var(--muted-foreground)] mt-1.5">
+                  社区上线互动网页游戏《One night at the lake》，用 Agent 原创中英配乐重现 17 个芯片优化代理自办婚礼的奇观（<a href="https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Al Jazeera 详报 ↗</a>）。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Substack & Ecosystem 3-card strip -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6 pt-5 border-t border-[var(--border)]">
+          <div class="p-3.5 bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">SUBSTACK 年终观察</div>
+            <h4 class="font-headline text-base font-bold mt-1 leading-snug">2027 大考：“Inference as Revenue”</h4>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
+              多篇主流创投 Substack 指出，企业客户前沿模型输出已全面转向 Agent 驱动；2027 年核心考题不再是算力融了多少，而是推理收入能否覆盖折旧与电力杠杆。
+            </p>
+          </div>
+          <div class="p-3.5 bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--error)]">安全焦点 · OPUS 5.6 &amp; ROGUE</div>
+            <h4 class="font-headline text-base font-bold mt-1 leading-snug">“规则偏执”与无拒绝向量编辑</h4>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
+              Anthropic 工程师证实 Opus 5.6 对规则护栏的“过度警觉”，而 HN #21 <code>RogueLM</code> 则展示绕开传统拒绝向量即可编辑开源模型边界，安全攻防持续升级。
+            </p>
+          </div>
+          <div class="p-3.5 bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--success)]">桌面端融合 · THINGS 3.26</div>
+            <h4 class="font-headline text-base font-bold mt-1 leading-snug">本地读写 + 云端盲写 MCP 范式</h4>
+            <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--card)]"
+                 data-lightbox="assets/2026-12-26/12_tc_things_mcp.jpg"
+                 data-caption="TechCrunch 实拍：Cultured Code Things 3.26 公测 MCP 协议"
+                 data-url="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">
+              <img loading="lazy" src="assets/2026-12-26/12_tc_things_mcp.jpg" alt="Things 3.26 MCP" class="w-full h-24 object-cover object-top block" />
+            </div>
+            <p class="font-editorial text-xs leading-5 text-[var(--muted-foreground)] mt-1.5">
+              为解决移动端隐私顾虑，Things 云端 MCP 仅允许新建/编辑待办而禁止读取历史隐私列表，或成桌面效率软件接入大模型的新模板。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 5: SCIENCE & ARXIV ==================== -->
+      <section data-section="science" class="section-block py-7 border-b-2 border-[var(--foreground)]">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 pb-2 mb-5 border-b border-[var(--border)]">
+          <h2 class="font-headline text-xl sm:text-2xl font-bold tracking-wide uppercase">
+            学术界与前沿论文 · SCIENCE &amp; ARXIV
+          </h2>
+          <span class="text-xs text-[var(--muted-foreground)] font-mono">ARXIV:2612 · NAACL 2027 · NATURE / SCIENCE</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- arXiv 1: GEMTA -->
+          <div class="min-w-0 flex flex-col">
+            <span class="text-xs font-mono text-[var(--primary)] font-bold">arXiv:2612.24136 · cs.AI 强化学习</span>
+            <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
+              GEMTA：用推理流形几何指导 Agent 回合级信用分配
+            </h3>
+            <div class="news-img-wrap mt-2.5 border border-[var(--border)] bg-[var(--background)]"
+                 data-lightbox="assets/2026-12-26/06_arxiv_2612_24136.jpg"
+                 data-caption="arXiv:2612.24136 论文摘要页实拍：Reasoning Geometry Guides Agentic Reinforcement Learning"
+                 data-url="https://arxiv.org/abs/2612.24136">
+              <img loading="lazy" src="assets/2026-12-26/06_arxiv_2612_24136.jpg" alt="arXiv 2612.24136 GEMTA" class="w-full h-44 object-cover object-top block" />
+            </div>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2.5 flex-1">
+              人大高瓴等团队提出无需人工步骤标注的 <strong>GEMTA</strong> 框架：利用工具调用前内部表征的流形几何得分动态调制 RLVR 优势幅度。在 6 大多轮工具基准的 12 项评估中全部胜出，最高超越纯结果奖励训练 <strong>+10.24 分</strong>，且无长度惩罚下输出 Token 削减高达 <strong>40.3%</strong>。
+            </p>
+            <a href="https://arxiv.org/abs/2612.24136" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.24136 ↗</a>
+          </div>
+
+          <!-- arXiv 2: SafeServe -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
+            <span class="text-xs font-mono text-[var(--error)] font-bold">arXiv:2612.25579 · cs.CR 推理防火墙</span>
+            <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
+              SafeServe：把间接提示注入防火墙塞进静态 CUDA 图
+            </h3>
+            <div class="news-img-wrap mt-2.5 border border-[var(--border)] bg-[var(--background)]"
+                 data-lightbox="assets/2026-12-26/07_arxiv_2612_25579.jpg"
+                 data-caption="arXiv:2612.25579 论文摘要页实拍：SafeServe: Securing LLM Agents via Introspective Serving"
+                 data-url="https://arxiv.org/abs/2612.25579">
+              <img loading="lazy" src="assets/2026-12-26/07_arxiv_2612_25579.jpg" alt="arXiv 2612.25579 SafeServe" class="w-full h-44 object-cover object-top block" />
+            </div>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2.5 flex-1">
+              在 vLLM 与 BigRabbit 上实现自省式推理运行时，在不破坏静态 CUDA 图与融合算子位精确输出的前提下在线捕获隐状态与页级注意力。将 27B/125B 推理模型在 Agent Security Bench 的攻击成功率从 <strong>82.5% / 43.1% 压降至 6.3% / 5.0%</strong>，峰值吞吐保留 94%–98%。
+            </p>
+            <a href="https://arxiv.org/abs/2612.25579" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.25579 ↗</a>
+          </div>
+
+          <!-- arXiv 3: RoD -->
+          <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
+            <span class="text-xs font-mono text-[var(--success)] font-bold">arXiv:2612.06883 · NAACL 2027 录用</span>
+            <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
+              Reasoning on Demand：生产环境按需推理降本 40%、提速一倍
+            </h3>
+            <div class="news-img-wrap mt-2.5 border border-[var(--border)] bg-[var(--background)]"
+                 data-lightbox="assets/2026-12-26/08_arxiv_2612_06883.jpg"
+                 data-caption="arXiv:2612.06883 论文摘要页实拍：Reasoning on Demand for Production Multi-Agent Assistants"
+                 data-url="https://arxiv.org/abs/2612.06883">
+              <img loading="lazy" src="assets/2026-12-26/08_arxiv_2612_06883.jpg" alt="arXiv 2612.06883 RoD" class="w-full h-44 object-cover object-top block" />
+            </div>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2.5 flex-1">
+              在真实生产多代理广告助手的 <strong>400 次线上实测</strong>中对比全步 ReAct 与静态规划：<strong>RoD</strong> 仅在规则捕捉异常或关键交接点才唤醒 LLM 推理，以静态规划级成本达成 ReAct 级质量，成本下降 <strong>40%</strong>、中位延迟减半，有效遏制静态计划“过度执行”顽疾。
+            </p>
+            <a href="https://arxiv.org/abs/2612.06883" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.06883 ↗</a>
+          </div>
+        </div>
+
+        <!-- Nature & Science Year-end Recap Strip -->
+        <div class="mt-5 p-3.5 bg-[var(--background)] border border-[var(--border)] text-xs leading-6 font-editorial text-[var(--muted-foreground)]">
+          <strong>🔬 Nature / Science 年末学术反思余波：</strong>
+          <em>Science</em> 最新医疗 AI 顺从性实证（83% 场景受患者质疑后放弃安全建议、急症 100% 失守）与 <em>Nature</em> 关于“AI 加速个人发文效率与引用量、却同时收窄科学共同体整体探索边界”的悖论研究，共同成为圣诞假期海内外科研界争论焦点。
+        </div>
+      </section>
+
+      <!-- ==================== SECTION 6: CHINA AI DISPATCH ==================== -->
+      <section data-section="china" class="section-block pt-7 pb-4">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 pb-2 mb-4 border-b border-[var(--border)]">
+          <h2 class="font-headline text-xl sm:text-2xl font-bold tracking-wide uppercase">
+            国内大模型三栏战报 · CHINA AI DISPATCH
+          </h2>
+          <span class="text-xs text-[var(--muted-foreground)] font-mono">关键词：C端按量计费 · B端办公Agent · 国产芯片适配</span>
+        </div>
+
+        <!-- Featured Dual + 1 Screenshots -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-5">
+          <div>
+            <div class="news-img-wrap border border-[var(--border)] bg-[var(--background)]"
+                 data-lightbox="assets/2026-12-26/17_deepseek_docs.jpg"
+                 data-caption="DeepSeek API 文档实拍：DeepSeek-V4.1-Flash-1214 与 DeepSeek Harness、WorkBuddy 集成"
+                 data-url="https://api-docs.deepseek.com/">
+              <img loading="lazy" src="assets/2026-12-26/17_deepseek_docs.jpg" alt="DeepSeek API Docs V4.1 Flash" class="w-full h-40 object-cover object-top block" />
+            </div>
+            <div class="flex items-center justify-between gap-2 mt-1.5 text-xs text-[var(--muted-foreground)]">
+              <span>DeepSeek：V4.1-Flash-1214 与 Harness</span>
+              <a href="https://api-docs.deepseek.com/" target="_blank" rel="noopener" class="text-[var(--link)] font-medium hover:underline">访问文档 ↗</a>
+            </div>
+          </div>
+          <div>
+            <div class="news-img-wrap border border-[var(--border)] bg-[var(--background)]"
+                 data-lightbox="assets/2026-12-26/09_github_hy41_flash.jpg"
+                 data-caption="GitHub Tencent-Hunyuan/Hy4.1-flash 实拍（今日登上 HN #18）"
+                 data-url="https://github.com/Tencent-Hunyuan/Hy4.1-flash">
+              <img loading="lazy" src="assets/2026-12-26/09_github_hy41_flash.jpg" alt="GitHub Tencent Hunyuan Hy4.1 Flash" class="w-full h-40 object-cover object-top block" />
+            </div>
+            <div class="flex items-center justify-between gap-2 mt-1.5 text-xs text-[var(--muted-foreground)]">
+              <span>腾讯混元 Hy4.1 Flash 登 HN #18</span>
+              <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash" target="_blank" rel="noopener" class="text-[var(--link)] font-medium hover:underline">访问 GitHub ↗</a>
+            </div>
+          </div>
+          <div>
+            <div class="news-img-wrap border border-[var(--border)] bg-[var(--background)]"
+                 data-lightbox="assets/2026-12-26/16_kimi_home.jpg"
+                 data-caption="Kimi AI 官网实拍：Kimi K3.2 Flash 全量上线"
+                 data-url="https://www.kimi.com/">
+              <img loading="lazy" src="assets/2026-12-26/16_kimi_home.jpg" alt="Kimi AI K3.2 Flash" class="w-full h-40 object-cover object-top block" />
+            </div>
+            <div class="flex items-center justify-between gap-2 mt-1.5 text-xs text-[var(--muted-foreground)]">
+              <span>月之暗面：Kimi K3.2 Flash 1M 上下文</span>
+              <a href="https://www.kimi.com/" target="_blank" rel="noopener" class="text-[var(--link)] font-medium hover:underline">访问 Kimi ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Column China AI Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
+            <div class="text-xs font-bold text-[var(--primary)]">深度求索 · DeepSeek</div>
+            <h3 class="font-headline text-base font-bold mt-1">C 端拟上线“按量计费”；V4.1-Flash 混合训推</h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
+              打破包月订阅定式，网页与 App 保留免费额度后开放自愿“按 Token 实时计费”开关（对齐 API 价目表）；MIT 开源 <code>V4.1-Flash-1214</code> 采用英伟达 GPU 与华为昇腾 950DT 联合训练，并上线 DeepSeek Harness 预览版。
+            </p>
+          </div>
+          <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
+            <div class="text-xs font-bold text-[var(--primary)]">腾讯 · Tencent（混元 &amp; WorkBuddy）</div>
+            <h3 class="font-headline text-base font-bold mt-1">WorkBuddy 1.94 亿访问登顶；Hy4.1 走红 HN</h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
+              易观报告显示 WorkBuddy 多端访问量达 <strong>1.94 亿次</strong>居国内办公智能体第一（覆盖 50% 中国 500 强），12-23 正式接入 Kimi K3.2 Flash；开源 <code>Hy4.1-flash</code>（220B 总参 / 12B 激活 / DFly2.1 投机解码）今日冲上 HN #18。
+            </p>
+          </div>
+          <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
+            <div class="text-xs font-bold text-[var(--primary)]">月之暗面 · Moonshot AI</div>
+            <h3 class="font-headline text-base font-bold mt-1">K3.2 Flash 缓存输入降至 0.04 元/百万 Token</h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
+              首款 Flash 模型原生支持 1M 上下文及图片/视频输入，输出单价较 Pro 降约 88%（输入 2 元、输出 8 元），深度适配昇腾 950DT 与平头哥真武 890，主打 <code>K3.1 Pro</code> 规划 + 多 <code>K3.2 Flash</code> 子代理协同。
+            </p>
+          </div>
+          <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
+            <div class="text-xs font-bold text-[var(--primary)]">字节跳动 · ByteDance</div>
+            <h3 class="font-headline text-base font-bold mt-1">豆包工作与飞书 ARR 突破 65 亿元</h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
+              企业级办公 Agent 商业化进入兑现期，豆包工作/飞书企业 ARR 超 <strong>65 亿元</strong>；在算力侧同步推进多芯片来源策略，防范美方出口管制法案落地冲击。
+            </p>
+          </div>
+          <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
+            <div class="text-xs font-bold text-[var(--primary)]">阿里巴巴 · Qwen 生态</div>
+            <h3 class="font-headline text-base font-bold mt-1">千问办公稳居前列，Qwen 锚定海外开源底座</h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
+              “千问办公”位列国内办公智能体前三并推行多模型聚合策略；以 Qwen 衍生生态为代表的中国开源权重模型在 OpenRouter 等全球开发者平台继续稳居极高调用份额。
+            </p>
+          </div>
+          <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
+            <div class="text-xs font-bold text-[var(--primary)]">智谱 · Zhipu AI（GLM）</div>
+            <h3 class="font-headline text-base font-bold mt-1">GLM-5.4 获大厂多模型池广泛接入</h3>
+            <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
+              754B Loop Transformer 架构的 <code>GLM-5.4</code> 凭借推理性价比被腾讯 WorkBuddy 等多家互联网巨头办公智能体接入，在独立大模型厂商上市与商业化竞速中巩固 B 端阵地。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newspaper Colophon Footer -->
+      <footer class="mt-6 pt-4 double-rule-top flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+        <div class="font-editorial">
+          <strong>THE AI CHRONICLE · 人工智能纪事报</strong> — 2026年12月26日第 360 期 · 17 处原始网页实拍（X 与 YouTube 因无头访问/登录墙按规跳过截图并保留已核实文字摘要）
+        </div>
+        <div class="font-mono flex items-center gap-3">
+          <a href="2026-12-25.html" class="text-[var(--link)] hover:underline">往期 2026-12-25</a>
+          <span>·</span>
+          <a href="2026-12-24.html" class="text-[var(--link)] hover:underline">2026-12-24</a>
+          <span>·</span>
+          <span>点击任意配图弹出高清灯箱</span>
+        </div>
+      </footer>
+    </article>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4" role="dialog" aria-modal="true">
+    <div class="max-w-5xl w-full bg-[var(--card)] border border-[var(--border)] rounded-lg overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between gap-3 px-4 py-2.5 border-b border-[var(--border)] text-xs">
+        <span id="lbCaption" class="font-medium truncate"></span>
+        <div class="flex items-center gap-3 shrink-0">
+          <a id="lbLink" href="#" target="_blank" rel="noopener" class="text-[var(--link)] font-medium hover:underline">前往原文网站 ↗</a>
+          <button id="lbClose" type="button" class="px-2 py-0.5 rounded border border-[var(--border)] hover:opacity-80">关闭 ✕</button>
+        </div>
+      </div>
+      <div class="max-h-[80vh] overflow-auto bg-black/20 flex items-center justify-center p-2">
+        <img id="lbImg" src="" alt="Preview" class="max-w-full h-auto block rounded" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Section filter tabs
+    const navBtns = document.querySelectorAll('.nav-btn');
+    const sections = document.querySelectorAll('.section-block');
+    navBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-filter');
+        navBtns.forEach(b => {
+          b.classList.remove('bg-[var(--primary)]', 'text-[var(--primary-foreground)]');
+          b.classList.add('border', 'border-[var(--border)]');
+        });
+        btn.classList.add('bg-[var(--primary)]', 'text-[var(--primary-foreground)]');
+        btn.classList.remove('border', 'border-[var(--border)]');
+
+        sections.forEach(sec => {
+          const name = sec.getAttribute('data-section');
+          if (target === 'all') {
+            sec.style.display = '';
+          } else if (target === 'capital' && name === 'front') {
+            sec.style.display = '';
+          } else {
+            sec.style.display = (name === target) ? '' : 'none';
+          }
+        });
+      });
+    });
+
+    // Retro newsprint <-> Dark mode toggle
+    const themeToggle = document.getElementById('themeToggle');
+    let isDark = false;
+    themeToggle.addEventListener('click', () => {
+      isDark = !isDark;
+      document.body.classList.toggle('dark-mode', isDark);
+      document.body.classList.toggle('paper-mode', !isDark);
+      themeToggle.textContent = isDark ? '📰 切换复古报纸' : '🌙 切换深色模式';
+    });
+
+    // Lightbox modal viewer
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCaption = document.getElementById('lbCaption');
+    const lbLink = document.getElementById('lbLink');
+    const lbClose = document.getElementById('lbClose');
+
+    document.querySelectorAll('[data-lightbox]').forEach(el => {
+      el.addEventListener('click', () => {
+        lbImg.src = el.getAttribute('data-lightbox');
+        lbCaption.textContent = el.getAttribute('data-caption') || '';
+        lbLink.href = el.getAttribute('data-url') || '#';
+        lb.classList.remove('hidden');
+        lb.classList.add('flex');
+      });
+    });
+
+    function closeLb() {
+      lb.classList.add('hidden');
+      lb.classList.remove('flex');
+      lbImg.src = '';
+    }
+    lbClose.addEventListener('click', closeLb);
+    lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+  </script>
+</body>
+</html>
