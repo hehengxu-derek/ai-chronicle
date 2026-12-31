@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The AI Chronicle · 人工智能纪事报 — 2026年12月29日</title>
-  <meta name="description" content="2026年12月29日全球AI前沿情报大报：Claude 桌面端暗藏 Umber Finch 设备探测引发 HN #4 Time to DeClaude（1,357 赞）退订潮、微软提前两年至 2027 强推后量子加密（PQC）、新加坡正式起诉 Megaspeed 涉 576 台英伟达 AI 芯片服务器、标普下调英伟达评级至 AA-、Springer Nature 遭网袭停摆及 arXiv:2612 四篇机器人与自改进前沿论文。" />
-  <meta property="og:title" content="The AI Chronicle · 人工智能纪事报（2026-12-29）" />
-  <meta property="og:description" content="10 处原始信源实拍 · 40+ 条永久直链：Anthropic Umber Finch 隐私风暴、微软 PQC 提前至 2027、新加坡起诉 Megaspeed、DeepSeek 工程师年终长文与 arXiv 2612 四篇前沿论文" />
-  <meta property="og:image" content="https://hehengxu-derek.github.io/ai-chronicle/assets/2026-12-29/01_declaude_front.jpg" />
+  <title>The AI Chronicle · 人工智能纪事报 — 2026年12月31日</title>
+  <meta name="description" content="2026年12月31日全球AI前沿情报大报（年终收官版）：Google 披露平安夜 Gemini 4 Hydrogen/Carbon 代码失窃并向 SEC 备案、NIST/NSA 双箭齐发加速抗量子与抗 AI 密码迁徙、马斯克硬刚 NYT 澄清“tainted data”争端并公布特斯拉长期协议、Broadcom $157 亿赋能 Oracle/OpenAI Jalapeño 芯片闭环、Anthropic 估值破 $2 万亿、木头姐加仓台积电 29% 腰斩英伟达、阿里发布 Qwen-Image-3.5、ICML 2027 封堵 LLM p-hacking 及 arXiv 五篇重磅论文。" />
+  <meta property="og:title" content="The AI Chronicle · 人工智能纪事报（2026-12-31 年终收官版）" />
+  <meta property="og:description" content="13 处原始信源实拍 · 40+ 条永久直链：Google Gemini 4 圣诞失窃、NIST 急催 PQC、马斯克 vs Anthropic、$157 亿 Jalapeño 融资闭环、阿里 Qwen-Image-3.5 与 arXiv 前沿论文" />
+  <meta property="og:image" content="https://hehengxu-derek.github.io/ai-chronicle/assets/2026-12-31/01_google_gemini4_breach.jpg" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -118,16 +118,16 @@
       <!-- Top Utility Strip -->
       <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border)] text-xs text-[var(--muted-foreground)]">
         <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono">
-          <span>VOL. IV · NO. 363 · 晨刊正版</span>
+          <span>VOL. IV · NO. 365 · 年终收官版</span>
           <span class="hidden sm:inline">|</span>
-          <span>2026年12月29日 · 星期二</span>
+          <span>2026年12月31日 · 星期四</span>
           <span class="hidden md:inline">|</span>
-          <span class="hidden md:inline">北京 · 旧金山 · 新加坡 · 伦敦</span>
+          <span class="hidden md:inline">北京 · 旧金山 · 华盛顿 · 伦敦</span>
         </div>
         <div class="flex items-center gap-2 no-print">
-          <a href="2026-12-28.html"
+          <a href="2026-12-29.html"
              class="px-2.5 py-1 rounded border border-[var(--border)] text-xs font-medium text-[var(--link)] hover:opacity-80 transition">
-            ← 往期 12-28
+            ← 往期 12-29
           </a>
           <button id="themeToggle" type="button"
             class="px-2.5 py-1 rounded border border-[var(--border)] text-xs font-medium hover:opacity-80 transition">
@@ -154,16 +154,16 @@
         <div class="mt-3 pt-2 double-rule-top flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs italic text-[var(--muted-foreground)]">
           <span>“All Frontier Signals Verified at the Source”</span>
           <span>·</span>
-          <span>本期实拍 10 处原始信源 · 40+ 条可点击永久直链</span>
+          <span>本期实拍 13 处原始信源 · 40+ 条可点击永久直链</span>
           <span>·</span>
-          <span>截稿 2026-12-29 11:45 CST</span>
+          <span>截稿 2026-12-31 08:50 CST</span>
         </div>
       </header>
 
       <!-- Edition Navigation Bar -->
       <nav class="no-print py-2.5 border-b border-[var(--border)] overflow-x-auto whitespace-nowrap flex items-center gap-1.5 text-xs font-medium">
         <button data-filter="all" class="nav-btn px-3 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)]">全版阅览</button>
-        <button data-filter="front" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">头版 · 隐私与安全</button>
+        <button data-filter="front" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">头版 · 安全与密码</button>
         <button data-filter="xfeed" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">𝕏 前线推文</button>
         <button data-filter="investors" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">💰 投资大佬 𝕏 &amp; YT</button>
         <button data-filter="capital" class="nav-btn px-3 py-1 rounded border border-[var(--border)] hover:opacity-80">算力与资本</button>
@@ -175,20 +175,20 @@
       <!-- Key Numbers Strip -->
       <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 py-4 border-b border-[var(--border)]">
         <div class="px-3 py-2 border-l-2 border-[var(--error)]">
-          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">1,357 赞 / 136 项</div>
-          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">HN #4《Time to DeClaude》引爆风暴；Claude 桌面端暗藏 Umber Finch 可读 136 项设备字段</div>
+          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">SEC 8-K / 2 款模型</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Google 披露平安夜遭入侵，Gemini 4 Hydrogen 与 Carbon 代码失窃；NIST/NSA 急催 PQC 迁徙</div>
         </div>
         <div class="px-3 py-2 border-l-2 border-[var(--warning)]">
-          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">2027 年底（-2 年）</div>
-          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">微软 CTO 宣布提前两年完成混合后量子密码（PQC）迁移，直面 GPT-6.2 Cyber 等威胁</div>
+          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">$157 亿 / $2,320 亿</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Broadcom 5.5% 利率贷予 Oracle 采购 OpenAI 定制 Jalapeño 芯片；全行业芯片抵押债务达 $2,320 亿</div>
         </div>
         <div class="px-3 py-2 border-l-2 border-[var(--primary)]">
-          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">576 台 / AA-</div>
-          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">新加坡起诉 Megaspeed 涉 576 台英伟达服务器（$1.62 亿）；标普下调英伟达评级至 AA-</div>
+          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">$2 万亿 / +29% TSMC</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">SemiAnalysis 年终聚焦 Anthropic 估值破 $2 万亿；木头姐 ARK 12 月增持台积电 29% 腰斩英伟达</div>
         </div>
         <div class="px-3 py-2 border-l-2 border-[var(--success)]">
-          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">10 万+ / 400T</div>
-          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Nature 估算年内超 10 万条 AI 幻觉引文渗入文献库；字节豆包日均 Token 迈过 400 万亿</div>
+          <div class="font-headline text-2xl sm:text-3xl font-bold tabular-nums">1,481 Elo / 8.0%</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">阿里 12-30 发 Qwen-Image-3.5 支持百轮编辑；SlopBench 揭 AI 自评偏好 98% 人类仅选 8.0%</div>
         </div>
       </section>
 
@@ -200,35 +200,35 @@
           <div class="lg:col-span-8 min-w-0">
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-xs font-bold tracking-[0.16em] uppercase text-[var(--error)]">
-                ● 头版头条 · 隐私风波与密码重构
+                ● 头版头条 · 模型安防与密码紧急迁徙
               </span>
-              <span class="text-xs font-mono text-[var(--muted-foreground)]">DECLAUDE · MICROSOFT PQC · SPRINGER · 2026-12-28/29</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">GOOGLE 8-K · NIST PQC · NSA · 2026-12-29/30</span>
             </div>
 
             <h2 class="font-headline text-2xl sm:text-4xl font-bold leading-tight tracking-tight">
-              Claude 桌面端暗藏“Umber Finch”设备探测引爆 DeClaude 退订潮；微软提前两年至 2027 强推后量子加密
+              Google 证实黑客平安夜盗走 Gemini 4 Hydrogen 与 Carbon 代码并向 SEC 备案；NIST 与 NSA 双箭连发加速抗 AI 密码迁徙
             </h2>
             <p class="font-editorial text-sm sm:text-base text-[var(--muted-foreground)] mt-2 leading-relaxed">
-              过去 24 小时全球开发者与安全界遭遇双重冲击：Anthropic 被逆向曝光在桌面端静默植入加密指纹模块 <code>umber-finch.bin</code>，触发 HN 双榜热议与“Time to DeClaude”抵制运动；同日微软联合多家巨头将后量子密码（PQC）大限大幅提前两年至 2027 年底，以对冲 GPT-6.2 Cyber 等前沿模型对经典密码与系统漏洞的自动化击穿风险。
+              2026 年最后 48 小时，前沿 AI 实验室的安全防线与基础密码体系同时响起最高警报：Alphabet 向美国证监会提交 Form 8-K 重大网络安全披露，确认攻击者利用员工凭证漏洞窃取了两款 Gemini 4 模型代码；几乎同一时间，NIST（12 月 30 日更新）与 NSA 后量子密码声明双双登上 Hacker News 首页，明言“美国前沿 AI 实验室近期披露的密码分析进展”已迫使传统公钥加密加速退场。
             </p>
 
             <!-- Hero Screenshot -->
             <figure class="mt-4">
               <div class="news-img-wrap border border-[var(--border)] bg-[var(--background)]"
-                   data-lightbox="assets/2026-12-29/01_declaude_front.jpg"
-                   data-caption="DeClaude (de-claude.net) 2026-12-29 实时实拍：社区发起取消订阅并自查设备指纹模块"
-                   data-url="https://de-claude.net/">
-                <img loading="lazy" src="assets/2026-12-29/01_declaude_front.jpg" alt="Time to DeClaude frontpage" class="w-full h-auto block" />
+                   data-lightbox="assets/2026-12-31/01_google_gemini4_breach.jpg"
+                   data-caption="Google 官方安全博客 2026-12-29 披露：未经授权的测试环境代码外泄事件（Gemini 4 Hydrogen 与 Carbon）"
+                   data-url="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">
+                <img loading="lazy" src="assets/2026-12-31/01_google_gemini4_breach.jpg" alt="Google Unauthorized exfiltration from a testing environment" class="w-full h-auto block" />
               </div>
               <figcaption class="flex flex-wrap items-center justify-between gap-2 mt-1.5 text-xs text-[var(--muted-foreground)] italic">
-                <span>图1 · DeClaude 2026-12-29 03:32 UTC 实时首页实拍（点击放大查看高清截图）</span>
+                <span>图1 · Google 官方博客《Unauthorized exfiltration from a testing environment》实时实拍（点击放大）</span>
                 <div class="flex gap-3 not-italic font-medium">
-                  <a href="https://de-claude.net/" target="_blank" rel="noopener"
-                     class="text-[var(--link)] hover:underline">Time to DeClaude ↗</a>
-                  <a href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener"
-                     class="text-[var(--link)] hover:underline">Umber-Finch-check ↗</a>
-                  <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/" target="_blank" rel="noopener"
-                     class="text-[var(--link)] hover:underline">微软 PQC 公告 ↗</a>
+                  <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener"
+                     class="text-[var(--link)] hover:underline">Google 官方通告 ↗</a>
+                  <a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" target="_blank" rel="noopener"
+                     class="text-[var(--link)] hover:underline">The Hacker News ↗</a>
+                  <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank" rel="noopener"
+                     class="text-[var(--link)] hover:underline">NIST 迁徙路线图 ↗</a>
                 </div>
               </figcaption>
             </figure>
@@ -236,65 +236,69 @@
             <!-- Two-Column Newspaper Copy -->
             <div class="mt-4 columns-1 md:columns-2 gap-6 text-sm leading-7 font-editorial space-y-3">
               <p class="drop-cap">
-                这场年末最猛烈的开发者信任危机始于圣诞逆向报告。开源项目 <code>LiteLoaderCC</code> 在官方 Windows 与 macOS 版 <strong>Claude Desktop</strong>（12 月 15–28 日发布的 4 个版本分支）中发现加密二进制模块 <code>umber-finch.bin</code>：用户登录受测账号后，Anthropic 服务端下发密钥解锁该模块并执行静默探测——离线代码分析显示其具备 <strong>153 次原生系统调用</strong>、覆盖 <strong>136 项设备数据字段</strong>，包括 TPM 安全芯片密钥、Windows 机器码、BitLocker 与杀软状态、网络端口、代理配置、虚拟机/调试器指纹以及 5 秒键鼠事件计数。
+                这场年末震动硅谷的模型失窃案发生在西方圣诞假期防卫窗口。Google 安全工程副总裁 <strong>Heather Adkins</strong> 与 Google Cloud 首席信息安全官 <strong>Chris Betz</strong> 联合署名披露：12 月 24 日与 25 日，一名外部入侵者利用员工凭证相关漏洞，闯入托管 Gemini 模型的独立云测试环境，并成功获取两款主力商用版本——<strong>Gemini 4 Hydrogen</strong> 与 <strong>Gemini 4 Carbon</strong> 的模型代码副本。Alphabet 随即依照 SEC 重大网络安全事件规定（Form 8-K Item 1.05）向监管与投资者正式备案。
               </p>
               <p>
-                尽管抓包显示服务端实际通常仅拉取约 26 项且不读取具体按键或聊天正文，社区仍因“未告知且远程解密执行”炸锅。过去 24 小时，号召迁离 Claude 的追踪站 <a href="https://de-claude.net/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Time to DeClaude</a> 在 Hacker News 狂揽 <strong>1,357 赞 / 297 评</strong>，本地日志自查脚本 <a href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Umber-Finch-check</a> 同获 <strong>757 赞 / 269 评</strong>。Anthropic 工程师 Addy Osmani 随后公开确认，此系 12 月 15–27 日针对 <strong>不到 10% 账号</strong>的反黑产养号与灰产倒卖测试，目前已切断触发并在 <code>19.39161.8</code> 与 <code>20.3155.2</code> 版本彻底删除。
+                Google 强调安全团队已迅速封堵测试环境入口，现场取证未发现模型篡改、内部人员勾连或用户及训练数据外泄，未发布的下一代前沿版本亦未受波及，全线产品运转正常。然而安全界迅速捕捉到两处耐人寻味的信号：其一，官方全文刻意仅提“model code（模型代码）”而未明确交代核心权重（weights）是否一并外泄；其二，Google 在通告中直言针对头部 AI 实验室的代码外泄与模型蒸馏企图正在全行业激增，迫使其全面动员自动化检测、<strong>反蒸馏采样（anti-distillation）</strong>与 SAIF 安全框架。
               </p>
               <p>
-                与桌面端风控争议并行的是全行业底层安全防线的急速收紧。微软 Azure CTO <strong>Mark Russinovich</strong> 发布安全路线图重磅调整，将微软核心产品与服务切换至<strong>混合后量子密码（PQC）</strong>的目标期限由 2029 年<strong>整整提前两年至 2027 年底</strong>。微软联合 OpenAI、Anthropic、Google、Apple、Meta、AWS 与 Oracle 指出，前沿模型已展现出高速探查经典加密数学假设与二进制漏洞的能力。
+                当实验室忙于防范外部窃密之际，前端加密基础设施的“量子+AI 双重倒计时”亦在 12 月 30 日骤然提速。美国国家标准与技术研究院（<strong>NIST</strong>）于 12 月 30 日紧急更新《Cryptographic Algorithm Transitions》指南并在 Hacker News 以 <strong>205 赞</strong>冲上头名；国家安全局（<strong>NSA</strong>）同步发表的《美国政府后量子密码后续联合声明》亦以 <strong>127 赞</strong>跻身 HN #15。
               </p>
               <p>
-                这一担忧并非空穴来风：OpenAI 近日在 Daybreak 计划中推出的 <strong>GPT-6.2 Cyber</strong> 与 <strong>GPT-6.3 Astra</strong> 已可在无源码条件下自主构造可用漏洞利用代码并完成补丁红队校验；而在学术出版界，出版巨头 <strong>Springer Nature</strong> 自平安夜遭重大网络攻击后，旗下 <em>Nature</em>、<em>BioMed Central</em> 与审稿平台 <em>SNAPP</em> 连续多日呈现 <code>503</code> 停摆（今日登上 HN #17），12 月 28 日起方才启动分阶段恢复。
+                值得高度警惕的是，NIST 在最新正文罕见将紧迫度归因于两条并行线索——不仅源于量子计算逼近密码分析临界点，更因为“<strong>美国前沿 AI 实验室近期披露的密码分析突破已直接波及传统公钥算法</strong>”。依据第 14412 号行政令，NIST 正式加速推进从 RSA 及 P-256、Ed25519 等 384 位以下椭圆曲线向 <strong>ML-KEM（FIPS 203）</strong>、<strong>ML-DSA（FIPS 204）</strong> 与 <strong>SLH-DSA（FIPS 205）</strong> 全面切换。
               </p>
             </div>
 
             <!-- Pull Quote -->
             <blockquote class="my-5 px-4 py-3 border-l-4 border-[var(--foreground)] bg-[var(--background)] font-editorial italic text-sm sm:text-base leading-relaxed">
-              “DeClaude is a community call to cancel Claude and move your work elsewhere. What sparked it? An encrypted device-fingerprinting module shipped quietly inside official builds.”
+              “Continued progress toward a cryptanalytically relevant quantum computer, along with cryptanalytic advances recently disclosed by U.S. frontier AI labs that affect traditional public-key algorithms, has made the migration to post-quantum cryptography (PQC) more urgent.”
               <footer class="not-italic text-xs text-[var(--muted-foreground)] mt-1.5 font-sans">
-                —— Time to DeClaude &amp; Umber-Finch-check 社区联合追踪（Hacker News · 2026-12-29）
+                —— NIST CSRC《Cryptographic Algorithm Transitions》（2026-12-30 最新修订 · HN #1）
               </footer>
             </blockquote>
 
             <!-- Two Sub-Stories Under the Fold -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-4 border-t border-[var(--border)]">
-              <!-- Sub 1: OpenAI GPT-6.2 Cyber -->
+              <!-- Sub 1: The Hacker News -->
               <div>
-                <div class="text-xs font-bold tracking-wider uppercase text-[var(--primary)] mb-1">攻防能力 · OPENAI DAYBREAK</div>
+                <div class="text-xs font-bold tracking-wider uppercase text-[var(--error)] mb-1">安全追踪 · THE HACKER NEWS</div>
                 <h3 class="font-headline text-lg font-bold leading-snug">
-                  GPT-6.2 Cyber 与 Astra 开放防御授权：无源码自主挖洞与补丁红队验证
+                  圣诞入侵细节还原：员工凭证成突破口，反蒸馏采样升格为头号防线
                 </h3>
                 <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
-                     data-lightbox="assets/2026-12-29/12_openai_cyber.jpg"
-                     data-caption="OpenAI 官方页面实拍：在 Daybreak 中推出 GPT-6.2 Cyber 与网络安全关键级模型"
-                     data-url="https://openai.com/index/introducing-gpt-6-2-cyber/">
-                  <img loading="lazy" src="assets/2026-12-29/12_openai_cyber.jpg" alt="OpenAI GPT-6.2 Cyber Daybreak" class="w-full h-40 object-cover object-top block" />
+                     data-lightbox="assets/2026-12-31/02_thn_gemini4.jpg"
+                     data-caption="The Hacker News 2026-12-29 实拍：Google 确认黑客在圣诞期间窃取 Gemini 4 AI 模型代码"
+                     data-url="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html">
+                  <img loading="lazy" src="assets/2026-12-31/02_thn_gemini4.jpg" alt="The Hacker News Gemini 4 breach" class="w-full h-40 object-cover object-top block" />
                 </div>
                 <p class="font-editorial text-xs sm:text-sm leading-6 mt-2 text-[var(--muted-foreground)]">
-                  OpenAI 通过 Amazon Bedrock 等受控通道向 Daybreak Red 客户开放 <code>GPT-6.2 Cyber</code> 及放宽安全拒答的 <code>GPT-6.3 Astra</code>，凸显防御者必须用同代 AI 跑赢自动化零日渗透。
+                  The Hacker News 拆解指出，此次攻破独立云测试环境虽未波及生产库，但已与同周 OpenAI、Anthropic 面临的蒸馏及设备指纹风波形成呼应——模型知识产权保卫战正式进入常态化对抗。
                 </p>
-                <a href="https://openai.com/index/introducing-gpt-6-2-cyber/" target="_blank" rel="noopener"
-                   class="inline-block mt-1.5 text-xs font-medium text-[var(--link)] hover:underline">查看 OpenAI 官方公告 ↗</a>
+                <a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" target="_blank" rel="noopener"
+                   class="inline-block mt-1.5 text-xs font-medium text-[var(--link)] hover:underline">阅读 The Hacker News 原文 ↗</a>
               </div>
 
-              <!-- Sub 2: Guardian Singapore Megaspeed -->
+              <!-- Sub 2: NIST PQC -->
               <div>
-                <div class="text-xs font-bold tracking-wider uppercase text-[var(--error)] mb-1">芯片走私案 · THE GUARDIAN 12-28</div>
+                <div class="text-xs font-bold tracking-wider uppercase text-[var(--primary)] mb-1">密码迁徙 · NIST &amp; NSA 12-30 双箭齐发</div>
                 <h3 class="font-headline text-lg font-bold leading-snug">
-                  新加坡正式起诉 Megaspeed：576 台受限英伟达芯片服务器涉 $1.62 亿转运
+                  HN #1 &amp; #15 双榜共振：384 位以下椭圆曲线进入“立即淘汰”倒计时
                 </h3>
                 <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
-                     data-lightbox="assets/2026-12-29/03_guardian_megaspeed.jpg"
-                     data-caption="The Guardian 2026-12-28 09:35 EST 实拍：新加坡正式起诉 Megaspeed 涉嫌英伟达 AI 芯片走私"
-                     data-url="https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china">
-                  <img loading="lazy" src="assets/2026-12-29/03_guardian_megaspeed.jpg" alt="The Guardian Megaspeed Nvidia charges" class="w-full h-40 object-cover object-top block" />
+                     data-lightbox="assets/2026-12-31/03_nist_pqc.jpg"
+                     data-caption="NIST CSRC 2026-12-30 更新实拍：直指前沿 AI 实验室密码分析进展迫使加速迁徙 PQC"
+                     data-url="https://csrc.nist.gov/projects/crypto-transitions">
+                  <img loading="lazy" src="assets/2026-12-31/03_nist_pqc.jpg" alt="NIST Cryptographic Algorithm Transitions" class="w-full h-40 object-cover object-top block" />
                 </div>
                 <p class="font-editorial text-xs sm:text-sm leading-6 mt-2 text-[var(--muted-foreground)]">
-                  12 月 28 日新加坡检方以两项反洗钱罪名正式起诉 Megaspeed International，指控其联手 Aperia 欺瞒供应商，将 576 台搭载高端英伟达 AI 芯片的服务器（价值约 1.618 亿–1.62 亿美元）非法转移至 Superphi。
+                  继微软前日将混合 PQC 大限提前两年至 2027 年底后，NIST 12-30 更新页面明确取代旧版 SP 800-131A 指引，宣布 P-256 与 Ed25519 等曲线已不再安全冗余，NSA 同步发布联邦联合督促函。
                 </p>
-                <a href="https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china" target="_blank" rel="noopener"
-                   class="inline-block mt-1.5 text-xs font-medium text-[var(--link)] hover:underline">阅读 The Guardian 原文 ↗</a>
+                <div class="flex flex-wrap gap-3 mt-1.5 text-xs font-medium">
+                  <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank" rel="noopener"
+                     class="text-[var(--link)] hover:underline">NIST 过渡指南 ↗</a>
+                  <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/" target="_blank" rel="noopener"
+                     class="text-[var(--link)] hover:underline">NSA 联合声明 ↗</a>
+                </div>
               </div>
             </div>
           </div>
@@ -306,53 +310,61 @@
                 算力与资本电讯 · HARDWARE &amp; CAPITAL
               </div>
 
-              <!-- S&P Downgrades Nvidia -->
+              <!-- Broadcom & Oracle $15.7B Jalapeno -->
               <div class="mt-4">
-                <span class="text-xs font-mono text-[var(--error)] font-bold">CREDIT &amp; SILICON · 标普评级调整</span>
+                <span class="text-xs font-mono text-[var(--error)] font-bold">VENDOR FINANCING · $157 亿表外闭环</span>
                 <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
-                  标普下调英伟达信用评级至 AA-（展望负面）；内控与出口调查承压
+                  Broadcom 授信 $157 亿助 Oracle 采购 OpenAI 定制“Jalapeño”芯片再回租
                 </h3>
                 <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2">
-                  S&amp;P Global Ratings 将英伟达长期发行人信用评级由 <strong>AA 下调至 AA−</strong> 并给予负面展望，理由指向内部控制监督、季报 10-Q 延宕审查及持续发酵的出口合规调查（含新加坡 Megaspeed 案关联审视）。
+                  监管文件与年末媒体披露，<strong>Broadcom</strong> 拟以 <strong>5.5% 固定利率</strong>向 Oracle 提供最高 <strong>$157 亿美元</strong>延迟提款供应商信贷（开放提款至 2029 年 3 月，每笔分 5 年按季清偿）。
                 </p>
                 <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
-                  尽管二级市场自年内高点出现大幅波动，其底层出货动能仍由 <strong>Vera Rubin</strong> 机架爬坡与 SpaceX 2027 年巨额算力订单强力托底。
+                  资金将专项用于 Oracle 购入 Broadcom 与 OpenAI 联合研发的推理专用芯片 <strong>Jalapeño</strong> 并以云租赁形式回租 OpenAI，既锁住 2027 年推理算力，又将巨额 CapEx 隔离在 OpenAI 表外。
                 </p>
+                <a href="https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html" target="_blank" rel="noopener"
+                   class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">查看融资闭环报道 ↗</a>
               </div>
 
-              <!-- Foundry Robotics & Physical AI -->
+              <!-- Chip-Backed Debt $232B & Nvidia $70B -->
               <div class="mt-4 pt-4 border-t border-[var(--border)]">
-                <span class="text-xs font-mono text-[var(--success)] font-bold">PHYSICAL AI · 12-28 融资快报</span>
+                <span class="text-xs font-mono text-[var(--warning)] font-bold">SILICON LEVERAGE · $2,320 亿芯片债</span>
                 <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
-                  Foundry Robotics 获 $4,000 万融资；Physical Intelligence 估值冲上 $206 亿
+                  AI 芯片抵押债务飙至 $2,320 亿；英伟达年内参投 148 轮超 $700 亿成“AI 央行”
                 </h3>
                 <p class="font-editorial text-xs leading-6 mt-2 text-[var(--muted-foreground)]">
-                  12 月 28 日，<strong>Foundry Robotics</strong> 官宣完成 <strong>$4,000 万</strong>新一轮融资，用于扩张实体产能与工程团队；此前 <strong>Physical Intelligence</strong> 刚刚凭借 Avenir 与 Lux Capital 领投的 <strong>$15 亿</strong>巨额融资把估值推高至 <strong>$206 亿</strong>，同步释出跨硬件形态通用基座模型 <code>π1</code>。Agility Robotics 亦正借 SPAC 冲刺纳斯达克（代码 AGLT）。
+                  Dealroom 年末追踪显示，2026 年以 AI GPU 硬件本身作为抵押品的新云融资与设备租赁债务规模激增至 <strong>$2,320 亿美元</strong>；与此同时，英伟达全年参与 <strong>148 轮</strong>股权融资（总额超 <strong>$700 亿</strong>，高于 2025 年的 97 轮），深度绑定 OpenAI、Anthropic 与 xAI 采购循环。
                 </p>
-                <a href="https://www.newswire.ca/news-releases/foundry-robotics-announces-40-million-in-financing-nyse-content-update-816911783.html" target="_blank" rel="noopener"
-                   class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">查看 Foundry Robotics 公告 ↗</a>
+                <a href="https://dealroom.co/news/181639-ai-chip-backed-debt-hits-232b-nearly-all-raised-in-2026/" target="_blank" rel="noopener"
+                   class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">阅读 Dealroom 统计 ↗</a>
               </div>
 
-              <!-- TechCrunch 2027 Startup Lessons -->
+              <!-- SemiAnalysis $2T Anthropic & AMD World Labs -->
               <div class="mt-4 pt-4 border-t border-[var(--border)]">
-                <span class="text-xs font-mono text-[var(--warning)] font-bold">TECHCRUNCH · 2026-12-28</span>
+                <span class="text-xs font-mono text-[var(--primary)] font-bold">SEMIANALYSIS 12-30 · MODELS, MONEY, MEMORY</span>
                 <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
-                  《当 OpenAI 把你的路线图做进官方》：2027 AI 创业者五条求生法则
+                  Anthropic 估值年末冲破 $2 万亿；AMD 借 $82 亿收购 World Labs 对标 Omniverse
                 </h3>
+                <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
+                     data-lightbox="assets/2026-12-31/14_semianalysis.jpg"
+                     data-caption="SemiAnalysis Weekly 2026-12-30 年终特辑实拍：Anthropic 估值突破 $2 万亿，能否再翻倍？"
+                     data-url="https://semianalysis.com/weekly/latest/">
+                  <img loading="lazy" src="assets/2026-12-31/14_semianalysis.jpg" alt="SemiAnalysis 2027 Outlook Anthropic 2 Trillion" class="w-full h-36 object-cover object-top block" />
+                </div>
                 <p class="font-editorial text-xs leading-6 mt-2 text-[var(--muted-foreground)]">
-                  TechCrunch 12 月 28 日深访 Radical Ventures、Webflow 与 Airbyte 指出：随 OpenAI 与 Anthropic 加速“沿技术栈上移”吞噬应用层，2027 年初创公司唯有深挖专有业务工作流与闭环数据，才能避免被基座实验室“一夜清场”。
+                  SemiAnalysis 12 月 30 日年终特别节目指出 Anthropic 年终估值已跨越 <strong>$2 万亿美元</strong>门槛，“2027 谁来买单”与 HBM 内存墙成核心悬念；硬件侧 AMD 凭借 <strong>$82 亿</strong>全股并购李飞飞创立的 <strong>World Labs</strong> 补强空间智能与具身底座。
                 </p>
-                <a href="https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/" target="_blank" rel="noopener"
-                   class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">阅读 TechCrunch 原文 ↗</a>
+                <a href="https://semianalysis.com/weekly/latest/" target="_blank" rel="noopener"
+                   class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">收听 SemiAnalysis 12-30 特辑 ↗</a>
               </div>
 
               <!-- Frontier Briefs Box -->
               <div class="mt-4 p-3.5 bg-[var(--background)] border border-[var(--border)]">
-                <div class="text-xs font-bold tracking-wider uppercase mb-2.5">📌 24h 产业与开源急报</div>
+                <div class="text-xs font-bold tracking-wider uppercase mb-2.5">📌 24h 实验室、硬件与资本急报</div>
                 <ul class="space-y-2.5 text-xs leading-5 font-editorial">
-                  <li><strong>Meta FAIR 开源 Stem Fission：</strong>登上 HN #20（77 赞），高精度音频源分离模型可将歌曲拆分为人声、贝斯、鼓点等独立音轨（<a href="https://github.com/facebookresearch/stem-fission" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">GitHub ↗</a>）。</li>
-                  <li><strong>Apple 健康 AI 与 27.3 生态：</strong>持续在 iOS/macOS 27.3 深化端侧 Apple Intelligence，并扩展临床就诊前生物特征智能摘要研究。</li>
-                  <li><strong>日本 ¥160 万亿半导体与具身蓝图：</strong>批准跨越至 2030 年代的公私联合投资战略，聚焦芯片、垂直 AI 与机器人基建。</li>
+                  <li><strong>OpenAI 烧钱与硬件排期：</strong>年终报告测算其全年现金消耗约 <strong>$450 亿</strong>，预计 IPO 窗口延至 2027 年；无屏 AI 物理设备供应链排期推迟至明春并向企业生产力场景倾斜。</li>
+                  <li><strong>Meta Superintelligence Labs：</strong>持续扩编并迭代 <em>Muse Video 2</em> 与消费级代理矩阵，同步应对高管公开言论风波。</li>
+                  <li><strong>2026 物理 AI 创投收官：</strong>Waymo、Shield AI、Physical Intelligence、NEURA Robotics 与 Skild AI 领衔十亿美元级具身智能投资热潮。</li>
                 </ul>
               </div>
             </div>
@@ -371,7 +383,7 @@
         </div>
 
         <div class="mb-5 px-3.5 py-2 border border-dashed border-[var(--warning)] bg-[var(--background)] text-xs text-[var(--muted-foreground)] font-editorial">
-          <strong>※ 采集透明声明：</strong>内置浏览器工具因当前未连接 Hub 窗口报 <code>BROWSER_UNAVAILABLE</code>，无头 Chrome 实测访问 <code>x.com</code> 遭遇未登录空壳拦截；遵循“严禁绕过登录墙”规范，本版<strong>跳过 X 平台截图</strong>，以下 9 位 KOL 观点均经 12 月 27–29 日公开报道、官方博客及社区交叉核实并附直达主页。
+          <strong>※ 采集透明声明：</strong>内置 <code>browser</code> 子代理在当前无窗口运行环境下返回 <code>HUB_WINDOW_REQUIRED</code>，且 <code>x.com</code> 在未登录无头环境下强制跳转登录墙；遵循“严禁绕过登录墙”规范，本版<strong>跳过 X 平台截图</strong>，以下 9 位 KOL 观点均经 12 月 29–31 日公开报道、官方博客及权威检索交叉核实并附主页直链。
         </div>
 
         <!-- Row 1: Elon Musk, Sam Altman, Andrej Karpathy -->
@@ -379,41 +391,41 @@
           <!-- Elon Musk -->
           <div class="min-w-0 flex flex-col">
             <div class="flex items-center justify-between gap-2 mb-1">
-              <span class="text-xs font-bold tracking-wider uppercase text-[var(--primary)]">𝕏 · 马斯克 @elonmusk</span>
-              <span class="text-xs font-mono text-[var(--muted-foreground)]">Wattage &amp; Tonnage</span>
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--error)]">𝕏 · 马斯克 @elonmusk</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">12-30 硬刚 NYT</span>
             </div>
             <h3 class="font-headline text-lg font-bold leading-snug">
-              断言下阶段 AI 拼“瓦特与吨位”；预告 1.8 万亿循环架构 Grok 4.8
+              驳斥 SpaceX 用 Claude 训 Grok 报道：因“数据污染”主动断联，Tesla 刚签长期协议
             </h3>
             <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
-              在最新长访谈中提出 AI 决胜点正从静态数字语料转向电力、大规模集群与轨道物理基建（SpaceX / xAI / Tesla 协同）。
+              12 月 30 日在 X 连续发声痛批《纽约时报》失实，澄清系自己因“tainted data（产权归属争议）”短暂切断 SpaceX/Tesla 对 Claude 的访问，绝非遭对方封杀。
             </blockquote>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              技术侧同步预热基于循环架构（looped/recurrent）的 1.8 万亿参数 <strong>Grok 4.8 Beta</strong>，并披露几十万张 GPU 级自定义 C/C++ 训练栈及 SpaceX 对英伟达的巨额算力采购计划。
+              马斯克称 Grok 训练集高达 <strong>130 万亿 Token</strong>，微不足道的代码示例毫无意义；同时披露 <strong>Tesla 已与 Anthropic 签署长期使用协议</strong>，双方整体合作“非常积极”。
             </p>
             <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
               <a href="https://x.com/elonmusk" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @elonmusk 主页 ↗</a>
+              <a href="https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">Business Insider 实录 ↗</a>
             </div>
           </div>
 
           <!-- Sam Altman -->
           <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
             <div class="flex items-center justify-between gap-2 mb-1">
-              <span class="text-xs font-bold tracking-wider uppercase text-[var(--error)]">𝕏 · Sam Altman @sama</span>
-              <span class="text-xs font-mono text-[var(--muted-foreground)]">联邦监管与 Daybreak</span>
+              <span class="text-xs font-bold tracking-wider uppercase text-[var(--primary)]">𝕏 · Sam Altman @sama</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">联邦监管与定制芯</span>
             </div>
             <h3 class="font-headline text-lg font-bold leading-snug">
-              呼吁美设联邦 AI 监管局；靠 GPT-6.2 Cyber 抢跑主动防御授权
+              持续推动美设联邦 AI 监管局；$157 亿“Jalapeño”推理芯片闭环浮现
             </h3>
             <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
-              强调前沿模型已在关键维度迈过“比人类更聪明”的质变门槛，呼吁由政府制定高风险发布前安全闸门与相对算力/能力上限。
+              认为前沿模型在关键领域已越过“比人类更聪明”阈值，主张建立联邦安全审批与相对能力上限以防范高危外溢。
             </blockquote>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              随着 TechCrunch 今日发文警示 OpenAI 向应用层扩张挤压初创生存空间，如何平衡“安全闸门”与生态公平竞争仍是开发者质疑焦点。
+              商业算力端，伴随 Broadcom 5.5% 利率向 Oracle 授信 $157 亿采购定制 <code>Jalapeño</code> 芯片回租 OpenAI 的文件曝光，Altman 正在加速构建独立于 GPU 单一供应的推理底座。
             </p>
             <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
               <a href="https://x.com/sama" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @sama 主页 ↗</a>
-              <a href="https://openai.com/index/introducing-gpt-6-2-cyber/" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">GPT-6.2 Cyber ↗</a>
             </div>
           </div>
 
@@ -424,13 +436,13 @@
               <span class="text-xs font-mono text-[var(--muted-foreground)]">Agentic Engineering</span>
             </div>
             <h3 class="font-headline text-lg font-bold leading-snug">
-              “Agentic Engineering”取代手写代码：多编码代理调度与本地透明成底线
+              从 Vibe Coding 迈入多代理调度纪元；上下文工程走向极简与反讽
             </h3>
             <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
-              年末软件工程已“面目全非”——从早期 Vibe Coding 正式演进为并行驾驭自主编码 Agent 军团的系统工程。
+              年末软件工程范式彻底重写：人类角色已从逐行手写代码跃迁为编排自主编码 Agent 舰队与验证执行轨迹。
             </blockquote>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              正因工程师高度依赖本地编码助手深入系统底层，今日 Claude Desktop <code>Umber Finch</code> 静默探测事件才在 HN 引发 1,357 赞的剧烈反弹。
+              今日 HN #3《How LLMs work》交互式图解与 #9 爆红项目 <code>Shrooms.md</code>（用 27 万字杂学打破 Agent 上下文死循环）恰从科普与反讽两极折射这一工程日常。
             </p>
             <div class="mt-2 pt-2 border-t border-[var(--border)] text-xs">
               <a href="https://x.com/karpathy" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @karpathy 主页 ↗</a>
@@ -444,16 +456,16 @@
           <div class="min-w-0 flex flex-col">
             <div class="flex items-center justify-between gap-2 mb-1">
               <span class="text-xs font-bold tracking-wider uppercase text-[var(--primary)]">𝕏 · Jim Fan @DrJimFan</span>
-              <span class="text-xs font-mono text-[var(--muted-foreground)]">Physical AI · WAM</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">Physical AI · WoRV-0</span>
             </div>
             <h3 class="font-headline text-lg font-bold leading-snug">
-              视频世界模型碾压传统 VLA：具身智能迎来跨仿真器在线 RL 跃迁
+              具身智能复刻 LLM 推理跃迁：紧凑 9B 仿真世界模型仅用 1/82 算力打败前沿大模型
             </h3>
             <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
-              沿 SuperSONIC 与 DreamZero 路线推进端到端“视频世界-动作模型”，令机器人摆脱对昂贵人类遥操示教的依赖。
+              坚持机器人正沿大语言模型“预训练 → 推理”轨迹演化，世界模型与仿真在线/离线联合训练是摆脱昂贵遥操数据的唯一解。
             </blockquote>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              今日 arXiv 学术版《WAM Beats VLA》（114 任务胜 62 项）与清华《RUA-R1》（跨 7 仿真器在线 RL）正与该技术路线完全共振。
+              12 月 30 日 arXiv <code>cs.RO</code> 新发 <strong>WoRV-0</strong>（9B VLM 仅训 401 H200 小时在 RoboMME 达 93.1% 反超 GPT-6 Astra）与 <code>MixWorld</code> 再度验证这一技术路线。
             </p>
             <div class="mt-2 pt-2 border-t border-[var(--border)] text-xs">
               <a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @DrJimFan 主页 ↗</a>
@@ -464,16 +476,16 @@
           <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
             <div class="flex items-center justify-between gap-2 mb-1">
               <span class="text-xs font-bold tracking-wider uppercase text-[var(--warning)]">𝕏 · Serenity @aleabitoreddit</span>
-              <span class="text-xs font-mono text-[var(--muted-foreground)]">硬件供应链锚定</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">晶圆、HBM 与封装硬约束</span>
             </div>
             <h3 class="font-headline text-lg font-bold leading-snug">
-              穿透标普降级与走私案噪音：紧盯先进封装、HBM 与有效产能斜坡
+              穿透 $2,320 亿芯片债与巨头估值竞赛：全行业仍受台积电先进制程与供电铁律锁死
             </h3>
             <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
-              区分“纸面产能幻觉”与真实有效产能爬坡——光刻、CoWoS 封装、HBM 良率与机架电力仍是 2027 真正硬约束。
+              无论芯片设计师采用 GPU 还是定制 ASIC（如 OpenAI Jalapeño），最终都必须穿透光刻、CoWoS 封装、HBM 良率与有效电力爬坡。
             </blockquote>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              即便新加坡起诉 Megaspeed 与标普将英伟达下调至 AA- 引发短期情绪扰动，上游硬科技供应链的现金流与真实刚需仍具强韧性。
+              木头姐 ARKK 在 12 月末大举增持台积电 29% 并减半英伟达仓位的调仓动作，与“底层制造产能最稀缺”的供应链研判完全吻合。
             </p>
             <div class="mt-2 pt-2 border-t border-[var(--border)] text-xs">
               <a href="https://x.com/aleabitoreddit" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @aleabitoreddit 主页 ↗</a>
@@ -484,19 +496,20 @@
           <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
             <div class="flex items-center justify-between gap-2 mb-1">
               <span class="text-xs font-bold tracking-wider uppercase text-[var(--primary)]">𝕏 · SemiAnalysis @SemiAnalysis_</span>
-              <span class="text-xs font-mono text-[var(--muted-foreground)]">Q4 发布 228 模型</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">12-30 年终特辑</span>
             </div>
             <h3 class="font-headline text-lg font-bold leading-snug">
-              2026 Q4 全球模型发布飙至 228 个（日均近 3 个）；InferenceX 实测机架 TCO
+              2027 终极一问：Anthropic 年终已破 $2 万亿，明年真能再翻倍吗？
             </h3>
             <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
-              统计显示 Q4 涌现约 228 款新模型，海量专精小模型正倒逼软件行业重估定价权，并加剧基础设施投产悖论。
+              12 月 30 日《Models, Money, Memory》年终特辑指出，行业焦点已从“下一个技术瓶颈在哪”彻底转向“谁来为 50GW 级基建账单买单”。
             </blockquote>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              同步持续推进开源基准 <code>InferenceX</code>，量化评估新一代 <code>GB300 NVL72</code> 等高密度机架的真实推理每百万 Token 成本。
+              节目拆解了 Anthropic 一年内冲上 $2 万亿估值背后的算力毛利与内存带宽瓶颈，以及供应商循环融资对 2027 年现金流的反噬风险。
             </p>
-            <div class="mt-2 pt-2 border-t border-[var(--border)] text-xs">
-              <a href="https://x.com/SemiAnalysis_" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @SemiAnalysis_ 主页 ↗</a>
+            <div class="mt-2 pt-2 border-t border-[var(--border)] flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <a href="https://x.com/SemiAnalysis_" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @SemiAnalysis_ ↗</a>
+              <a href="https://semianalysis.com/weekly/latest/" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">12-30 播客原文 ↗</a>
             </div>
           </div>
         </div>
@@ -507,16 +520,16 @@
           <div class="min-w-0 flex flex-col">
             <div class="flex items-center justify-between gap-2 mb-1">
               <span class="text-xs font-bold tracking-wider uppercase text-[var(--warning)]">𝕏 · Ethan Mollick @emollick</span>
-              <span class="text-xs font-mono text-[var(--muted-foreground)]">One Useful Thing</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">组织评测盲区</span>
             </div>
             <h3 class="font-headline text-lg font-bold leading-snug">
-              “多智能体并发”超越线性预期：组织与高校远未做好准备
+              AI 自评自改走向“系统性自嗨”？SlopBench 与 ICML 新规敲响人类审校警钟
             </h3>
             <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
-              在 <em>One Useful Thing</em> 指出，当个体已能调度编码 Agent 独立完成大型模拟与全栈项目时，主流机构仍在用旧流程慢步试水。
+              当企业日益把工作流交给“AI 生成 + AI 裁判”闭环时，若缺乏真实人类盲测与先验约束，系统极易朝着人类厌恶的冗长套话狂奔。
             </blockquote>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              今日 Nature 论文揭露超 10 万条 AI 幻觉引文渗透学术库，亦从反面印证制度审校与工具治理尚未跟上生成速度。
+              今日 HN #10 <code>SlopBench</code>（模型裁判 98–100% 选中 16 轮改写版、人类盲测仅 8% 认可）与 ICML 2027 封堵 LLM p-hacking 新规正印证其长期警示。
             </p>
             <div class="mt-2 pt-2 border-t border-[var(--border)] text-xs">
               <a href="https://x.com/emollick" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @emollick 主页 ↗</a>
@@ -527,16 +540,16 @@
           <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
             <div class="flex items-center justify-between gap-2 mb-1">
               <span class="text-xs font-bold tracking-wider uppercase text-[var(--success)]">𝕏 · 宝玉 @dotey</span>
-              <span class="text-xs font-mono text-[var(--muted-foreground)]">中文开发工程圈</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">中文 AI 工程圈</span>
             </div>
             <h3 class="font-headline text-lg font-bold leading-snug">
-              Agent 安全透明度成焦点；DeepSeek 工程师年终自白与开源替代升温
+              多模态一致性编辑与长程 Agent 实测成岁末主线，理性甄别社交平台“夸大案例”
             </h3>
             <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
-              持续向中文开发者传递一线的编码 Agent 工作流实践，今日 DeClaude 风波与 DeepSeek 内核工程师长文同步引爆中外技术社群共鸣。
+              持续向中文开发圈拆解前沿模型实测与真实边界，提醒警惕社交媒体上关于 Agent “神奇自我突破”的夸大演示，关注可复现工作流。
             </blockquote>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              面对闭源桌面客户端隐藏风控探针争议，更多独立开发者开始将主力编码流水线迁移至可控的开源权重与本地代理框架。
+              岁末阿里 <code>Qwen-Image-3.5</code> 百轮编辑与开源社区 <code>EchoCUA</code> 无损投机加速，正为国内多模态设计与桌面代理带来立竿见影的工程提效。
             </p>
             <div class="mt-2 pt-2 border-t border-[var(--border)] text-xs">
               <a href="https://x.com/dotey" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @dotey 主页 ↗</a>
@@ -547,16 +560,16 @@
           <div class="min-w-0 lg:border-l border-[var(--border)] lg:pl-6 flex flex-col">
             <div class="flex items-center justify-between gap-2 mb-1">
               <span class="text-xs font-bold tracking-wider uppercase text-[var(--success)]">𝕏 · 孙宇晨 @justinsuntron</span>
-              <span class="text-xs font-mono text-[var(--muted-foreground)]">AI + 抗量子密码</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">PQC 与机器结算</span>
             </div>
             <h3 class="font-headline text-lg font-bold leading-snug">
-              微软提前两年切 PQC 印证跨界警钟：链上机器结算须加速抗 AI 密码升级
+              NIST 12-30 点名 AI 密码分析威胁：公链抗量子签名与机器结算加速合流
             </h3>
             <blockquote class="mt-2.5 pl-3 border-l-2 border-[var(--foreground)] font-editorial text-xs leading-5">
-              主张自主 AI 代理的链上机器支付结算将是刚需，但前提是公链底座必须提前部署抗量子、抗 AI 密码分析的新型签名方案。
+              自主 AI 代理高频调用链上资产与支付结算已成必然趋势，但前提是底层密码原语必须抵御前沿 AI 辅助的密码分析与量子计算冲击。
             </blockquote>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              与微软 Azure CTO 将混合 PQC 迁徙死线猛拉至 2027 年底形成跨行业同频共振。
+              随着 NIST 与 NSA 今日联合督促加速弃用 P-256、Ed25519 等经典曲线，Web3 基础设施的抗量子迁徙时间窗正急剧收窄。
             </p>
             <div class="mt-2 pt-2 border-t border-[var(--border)] text-xs">
               <a href="https://x.com/justinsuntron" target="_blank" rel="noopener" class="font-medium text-[var(--link)] hover:underline">访问 @justinsuntron 主页 ↗</a>
@@ -575,7 +588,7 @@
         </div>
 
         <div class="mb-5 px-3.5 py-2 border border-dashed border-[var(--warning)] bg-[var(--background)] text-xs text-[var(--muted-foreground)] font-editorial">
-          <strong>※ 采集透明声明：</strong><code>x.com</code> 登录墙及无头环境 <code>youtube.com</code> 频道页加载超时，本版按规范跳过该矩阵截图；下方 YouTube 栏目的最新更新日期、视频标题与永久直链均已通过 <strong>YouTube 官方频道 RSS（<code>feeds/videos.xml</code>）于 2026-12-29 实时抓取校验</strong>，<strong>All-In</strong> 与 <strong>ARK Invest</strong> 均在过去 14 小时内发布了全新视频！
+          <strong>※ 采集透明声明：</strong><code>x.com</code> 登录墙按规跳过截图；下方 YouTube 3 档播客的最新更新时间戳、视频标题与永久直链均已于 <strong>2026-12-31 08:33 CST 通过 YouTube 官方频道 RSS（<code>feeds/videos.xml</code>）实时抓取核验</strong>，<strong>All-In Podcast</strong> 与 <strong>ARK Invest</strong> 均在过去 18 小时内发布了全新内容！
         </div>
 
         <!-- Part A: 4 X Investors -->
@@ -590,10 +603,10 @@
               <span class="text-xs font-mono text-[var(--muted-foreground)]">@GavinSBaker</span>
             </div>
             <h3 class="font-headline text-base font-bold leading-snug">
-              追踪 2027 算力 ROI 与 Token 经济学分化：硬需求对抗信用收紧
+              台积电克制扩产充当“泡沫减震器”；定制芯片（Trainium / Jalapeño）重估
             </h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              Atreides 掌门人持续拆解万亿级基础设施 CapEx 与科技股分化格局，认为决定多空胜负的核心在于主流实验室商业 ARR 增速能否跑赢机架折旧与新云融资利率。
+              Atreides 掌门人指出 AI 扩张的终极刚性瓶颈在于先进制程晶圆与电网容量，TSMC 保守审慎的 CapEx 节奏反而防止全行业重演产能过剩崩盘；同步看好亚马逊 Trainium 等超大规模自研芯片替代逻辑。
             </p>
             <a href="https://x.com/GavinSBaker" target="_blank" rel="noopener"
                class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">访问 @GavinSBaker ↗</a>
@@ -606,10 +619,10 @@
               <span class="text-xs font-mono text-[var(--muted-foreground)]">@CathieDWood</span>
             </div>
             <h3 class="font-headline text-base font-bold leading-snug">
-              ARK 12-28 新片力挺 SpaceX；坚持芯片与电力瓶颈而非产能过剩论
+              ARKK 两周加仓台积电 29% 并腰斩英伟达；12-30 发声剖析 AI 时代赢家分化
             </h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              木头姐团队北京时间 12 月 29 日晨最新上线 SpaceX（SPCX）深度股票故事视频，延续其“轨道连接 + 算力 + 具身智能”融合叙事与代工/硬件长周期多头立场。
+              木头姐 12 月下旬果断从芯片设计向通用代工轮动（加仓 TSMC 近三成、减持 NVDA 近半以规避架构竞争波动）；12 月 30 日新片强调当前受限于芯片与电力短缺，绝非 1999 年电信带宽过剩泡沫（<a href="https://www.tradingview.com/news/gurufocus:38ec057b4094b:0-cathie-wood-s-ark-raises-tsmc-stake-29-while-halving-nvidia/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">持仓明细 ↗</a>）。
             </p>
             <a href="https://x.com/CathieDWood" target="_blank" rel="noopener"
                class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">访问 @CathieDWood ↗</a>
@@ -622,10 +635,10 @@
               <span class="text-xs font-mono text-[var(--muted-foreground)]">@altcap</span>
             </div>
             <h3 class="font-headline text-base font-bold leading-snug">
-              英伟达 AA- 降级与新云债务对决下，紧盯 2027 硬件周期拐点
+              审视 $157 亿表外租赁与 $2 万亿估值锚：2027 决胜商业 ARR 兑现率
             </h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              Altimeter 持续追踪高杠杆新云平台融资模型与英伟达芯片直租模式演进；面对标普 AA- 降级与出口案噪音，核心焦距仍在 Vera Rubin 交付节奏。
+              Altimeter 持续跟踪供应商循环融资与表外芯片租赁（Broadcom–Oracle–OpenAI 闭环）的杠杆弹性，强调 2027 年二级与一级市场定价将彻底回归单位 Token 推理毛利与真实企业付费留存。
             </p>
             <a href="https://x.com/altcap" target="_blank" rel="noopener"
                class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">访问 @altcap ↗</a>
@@ -638,10 +651,10 @@
               <span class="text-xs font-mono text-[var(--muted-foreground)]">@RayDalio</span>
             </div>
             <h3 class="font-headline text-base font-bold leading-snug">
-              信用降级与地缘执法共振：警惕债务杠杆与单一叙事踩踏
+              警示 AI 基建举债潮碰撞美债年息破万亿：警惕流动性挤压与硬资产对冲
             </h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-              桥水创始人关于“债务周期与流动性挤压”的警示正与标普对英伟达给出负面展望、AI 数据中心发债成本飙升形成相互印证，重申跨资产与硬资产对冲价值。
+              桥水创始人提醒，随数据中心公司债发行翻倍与 $2,320 亿芯片抵押债务扩张，科技巨头债务周期正与美国高企主权赤字产生宏观共振，重申黄金与跨资产分散配置在 2027 年的防御价值。
             </p>
             <a href="https://x.com/RayDalio" target="_blank" rel="noopener"
                class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">访问 @RayDalio ↗</a>
@@ -651,26 +664,26 @@
         <!-- Part B: 3 YouTube Investing Podcasts -->
         <div class="mt-6 pt-5 border-t border-[var(--border)]">
           <div class="text-xs font-bold tracking-[0.14em] uppercase text-[var(--error)] mb-3">
-            PART B · YOUTUBE 顶级投资播客与大佬访谈（官方 RSS 2026-12-29 实时核验）
+            PART B · YOUTUBE 顶级投资播客与大佬访谈（官方 RSS 2026-12-31 08:33 CST 实时核验）
           </div>
           <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <!-- All-In Podcast -->
             <div class="min-w-0 flex flex-col p-3.5 border border-[var(--border)] bg-[var(--background)]">
               <div class="flex items-center justify-between gap-2 mb-1">
                 <span class="text-xs font-bold text-[var(--error)]">▶ All-In Podcast</span>
-                <span class="text-xs font-mono text-[var(--success)] font-bold">2026-12-28 22:42 UTC · 新上线</span>
+                <span class="text-xs font-mono text-[var(--success)] font-bold">2026-12-30 20:26 UTC · 新上线</span>
               </div>
               <h3 class="font-headline text-base font-bold leading-snug">
-                Hugging Face CEO: AI Companies Are Virtue Signaling About AI Safety
+                All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba
               </h3>
               <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-                12 月 28 日晚最新释出切片直指部分前沿闭源巨头“安全道德表演”实为封杀开源（正片为 12-24 Clément Delangue 专访：OpenAI 入侵事件与开源保卫战）——恰与今日 DeClaude 风波互文。
+                北京时间今日凌晨最新上线年终重磅《2026 Bestie Awards》，全面复盘全年商业赢家、政经黑天鹅与科技地缘冲击；前一日（12-29）切片《AI Companies Are Not Being Honest About Cyberattacks》亦直指大厂隐瞒安全入侵（与 Google 8-K 案形成强烈互文）。
               </p>
               <div class="mt-2 flex flex-wrap gap-3 text-xs font-medium">
-                <a href="https://www.youtube.com/shorts/OIAnJF1IrNU" target="_blank" rel="noopener"
-                   class="text-[var(--link)] hover:underline">12-28 最新切片 ↗</a>
-                <a href="https://www.youtube.com/watch?v=22RCfIWi4-Y" target="_blank" rel="noopener"
-                   class="text-[var(--link)] hover:underline">完整正片 ↗</a>
+                <a href="https://www.youtube.com/watch?v=jCzAQb0EQgE" target="_blank" rel="noopener"
+                   class="text-[var(--link)] hover:underline">12-30 Bestie 年终正片 ↗</a>
+                <a href="https://www.youtube.com/shorts/9YXjJXn0hYs" target="_blank" rel="noopener"
+                   class="text-[var(--link)] hover:underline">12-29 网安切片 ↗</a>
                 <a href="https://www.youtube.com/@allin/videos" target="_blank" rel="noopener"
                    class="text-[var(--muted-foreground)] hover:underline">频道主页 ↗</a>
               </div>
@@ -679,20 +692,20 @@
             <!-- ARK Invest -->
             <div class="min-w-0 flex flex-col p-3.5 border border-[var(--border)] bg-[var(--background)]">
               <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-[var(--primary)]">▶ ARK Invest · Stock Stories</span>
-                <span class="text-xs font-mono text-[var(--success)] font-bold">2026-12-28 21:41 UTC · 新上线</span>
+                <span class="text-xs font-bold text-[var(--primary)]">▶ ARK Invest · Cathie Wood</span>
+                <span class="text-xs font-mono text-[var(--success)] font-bold">2026-12-30 15:01 UTC · 新上线</span>
               </div>
               <h3 class="font-headline text-base font-bold leading-snug">
-                SpaceX (SPCX): ARK's Stock Stories（附 2027 OpenAI 前瞻 #163）
+                Cathie Wood On What Separates Winners In The AI Era
               </h3>
               <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-                ARK 于 12 月 28 日晚正式上线全新长视频《SpaceX (SPCX)》，拆解商业航天与星链轨道算力长期估值逻辑；上期《Don’t Count Out OpenAI In 2027》持续讨论桌面代理爆发。
+                ARK 于 12 月 30 日深夜（北京时间）最新释出木头姐观点短片：围绕 AI 驱动的单兵人均产出飙升曲线，拆解积极重构工作流的企业如何拉开与观望者的代际差距，并重申芯片与电力供给约束论。
               </p>
               <div class="mt-2 flex flex-wrap gap-3 text-xs font-medium">
+                <a href="https://www.youtube.com/shorts/K_D8CMNN7Zg" target="_blank" rel="noopener"
+                   class="text-[var(--link)] hover:underline">观看 12-30 最新短片 ↗</a>
                 <a href="https://www.youtube.com/watch?v=DqFKZ-RNics" target="_blank" rel="noopener"
-                   class="text-[var(--link)] hover:underline">观看 12-28 SpaceX 新片 ↗</a>
-                <a href="https://www.youtube.com/watch?v=JU3QGvDjq2k" target="_blank" rel="noopener"
-                   class="text-[var(--link)] hover:underline">Brainstorm #163 ↗</a>
+                   class="text-[var(--link)] hover:underline">SpaceX Stock Story ↗</a>
                 <a href="https://www.youtube.com/@ARKInvest2015/videos" target="_blank" rel="noopener"
                    class="text-[var(--muted-foreground)] hover:underline">频道主页 ↗</a>
               </div>
@@ -702,17 +715,19 @@
             <div class="min-w-0 flex flex-col p-3.5 border border-[var(--border)] bg-[var(--background)]">
               <div class="flex items-center justify-between gap-2 mb-1">
                 <span class="text-xs font-bold text-[var(--warning)]">▶ BG2 Pod（Gerstner &amp; Gurley）</span>
-                <span class="text-xs font-mono text-[var(--muted-foreground)]">RSS 核验暂无上新 · 置顶</span>
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">RSS 核验暂无新更 · 置顶</span>
               </div>
               <h3 class="font-headline text-base font-bold leading-snug">
-                Jensen Huang | Does AI Revenue Justify Capex &amp; Why NVIDIA Can’t Ship Fast Enough
+                Why NVIDIA Can’t Ship Fast Enough &amp; Jensen Huang 算力资本开支长访谈
               </h3>
               <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2 flex-1">
-                官方 RSS 核验假日暂未发新片，其黄仁勋长访谈对 2027 算力瓶颈、开源 vs 闭源与供货速度的拆解，仍是今日对照标普 AA- 降级与 Megaspeed 案的核心锚点。
+                官方 RSS 核验岁末暂未上线新片，但其黄仁勋专访中关于“AI 营收能否支撑万亿 CapEx”及供货爬坡瓶颈的辩论，仍是今日对照 Broadcom $157 亿融资与 ARK 减持 NVDA 加仓 TSMC 的最佳坐标系。
               </p>
               <div class="mt-2 flex flex-wrap gap-3 text-xs font-medium">
+                <a href="https://www.youtube.com/shorts/K2yit6npVOI" target="_blank" rel="noopener"
+                   class="text-[var(--link)] hover:underline">RSS 最新切片 ↗</a>
                 <a href="https://www.youtube.com/watch?v=eS7qQ3WJSrw" target="_blank" rel="noopener"
-                   class="text-[var(--link)] hover:underline">观看完整专访 ↗</a>
+                   class="text-[var(--link)] hover:underline">完整专访 ↗</a>
                 <a href="https://www.youtube.com/@Bg2Pod/videos" target="_blank" rel="noopener"
                    class="text-[var(--muted-foreground)] hover:underline">频道主页 ↗</a>
               </div>
@@ -727,107 +742,108 @@
           <h2 class="font-headline text-xl sm:text-2xl font-bold tracking-wide uppercase">
             观点与开发者社区 · OP-ED &amp; HACKER NEWS
           </h2>
-          <span class="text-xs text-[var(--muted-foreground)] font-mono">HACKER NEWS LIVE · DECLAUDE · DEEPSEEK ENGINEER · LAVA · INFERENCE CO-OP</span>
+          <span class="text-xs text-[var(--muted-foreground)] font-mono">HACKER NEWS LIVE · HOW LLMS WORK · SHROOMS.MD · SLOPBENCH</span>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
           <!-- Left: Hacker News Live Front Page -->
           <div class="min-w-0">
-            <div class="text-xs font-bold uppercase tracking-wider text-[var(--error)] mb-1">HACKER NEWS 实时头版 · 2026-12-29 11:37 CST</div>
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--error)] mb-1">HACKER NEWS 实时头版 · 2026-12-31 08:41 CST</div>
             <h3 class="font-headline text-2xl font-bold leading-snug">
-              DeClaude 1,357 赞与 Umber-Finch 757 赞双线屠榜；DeepSeek 工程师自白与开源合作社齐聚首页
+              NIST 与 NSA 密码迁徙双登首页；《图解 LLM》693 赞、Agent “致幻蘑菇”与 SlopBench 霸榜
             </h3>
             <div class="news-img-wrap mt-3 border border-[var(--border)] bg-[var(--background)]"
-                 data-lightbox="assets/2026-12-29/04_hn_frontpage.jpg"
-                 data-caption="Hacker News 2026-12-29 实时头版实拍"
+                 data-lightbox="assets/2026-12-31/04_hn_frontpage.jpg"
+                 data-caption="Hacker News 2026-12-31 08:41 CST 实时头版实拍"
                  data-url="https://news.ycombinator.com/">
-              <img loading="lazy" src="assets/2026-12-29/04_hn_frontpage.jpg" alt="Hacker News Front Page Dec 29" class="w-full h-52 object-cover object-top block" />
+              <img loading="lazy" src="assets/2026-12-31/04_hn_frontpage.jpg" alt="Hacker News Front Page Dec 31" class="w-full h-52 object-cover object-top block" />
             </div>
             <ul class="mt-3 space-y-2 text-xs sm:text-sm font-editorial">
               <li>
-                <strong>#4（1,357 赞 / 297 评）：</strong>
-                <a href="https://de-claude.net/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Time to DeClaude</a>
-                （<a href="https://news.ycombinator.com/item?id=51093837" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— 抗议 Claude 桌面端暗藏设备指纹检测并汇集迁移替代方案。
+                <strong>#1（205 赞 / 73 评）：</strong>
+                <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">NIST – Cryptographic Algorithm Transitions</a>
+                （<a href="https://news.ycombinator.com/item?id=51125724" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— 12-30 更新急催 PQC 迁徙，点名前沿 AI 密码分析威胁。
               </li>
               <li>
-                <strong>#6（338 赞 / 189 评）：</strong>
-                <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">The Mind of a DeepSeek Engineer</a>
-                （<a href="https://news.ycombinator.com/item?id=51093131" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— Fred Gao 译介 DeepSeek V4.1 核心内核开发者刘胜与年终随笔。
+                <strong>#3（693 赞 / 149 评）：</strong>
+                <a href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">How LLMs work, an intuitive and visual guide</a>
+                （<a href="https://news.ycombinator.com/item?id=51120884" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— 极简交互式大模型原理长文。
               </li>
               <li>
-                <strong>#7（757 赞 / 269 评）：</strong>
-                <a href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Check if Claude Desktop's hidden device check ran on your computer</a>
-                （<a href="https://news.ycombinator.com/item?id=51093851" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— 本地日志离线自查工具。
+                <strong>#9（372 赞 / 122 评）：</strong>
+                <a href="https://github.com/xraymemory/shrooms.md" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Shrooms.md – recreational drugs for your agent</a>
+                （<a href="https://news.ycombinator.com/item?id=51120843" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— 讽刺 <code>SOUL.md</code> 的 27 万 Token 混沌语料“迷幻剂”。
               </li>
               <li>
-                <strong>#3（473 赞 / 112 评）：</strong>
-                <a href="https://lava.security/blog/ansible-galaxy-compromise" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Major breach of Ansible's official registry</a>
-                （<a href="https://news.ycombinator.com/item?id=51090466" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— 自动化运维生态供应链零日入侵。
+                <strong>#10（86 赞 / 26 评）：</strong>
+                <a href="https://arxiv.org/abs/2612.40127" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">When models prefer what humans strongly reject: Revision in open-ended domains</a>
+                （<a href="https://news.ycombinator.com/item?id=51125566" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— <code>SlopBench</code> 揭开 LLM 递归自改写泡沫。
               </li>
               <li>
-                <strong>#15（42 赞 / 9 评）：</strong>
-                <a href="https://inference.coop/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Inference Cooperative</a>
-                （<a href="https://news.ycombinator.com/item?id=51096845" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— 会员共治的开源权重与可再生能源 AI 算力合作社。
-              </li>
-              <li>
-                <strong>#17（45 赞 / 24 评）：</strong>
-                <a href="https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Springer Nature websites offline for days after cyberattack</a>
-                （<a href="https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">官方通告 ↗</a>）。
+                <strong>#15（127 赞 / 44 评）：</strong>
+                <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">USG Follow-Up Joint Statement on Post Quantum Cryptography</a>
+                （<a href="https://news.ycombinator.com/item?id=51125217" target="_blank" rel="noopener" class="text-[var(--muted-foreground)] hover:underline">HN</a>）— NSA 牵头联邦抗量子过渡联合声明。
               </li>
             </ul>
 
-            <!-- Substack Essay Highlight -->
+            <!-- SlopBench Highlight Card (with 09_arxiv_2612_40127 screenshot!) -->
             <div class="mt-4 p-3.5 border border-[var(--border)] bg-[var(--background)]">
-              <div class="text-xs font-bold uppercase tracking-wider text-[var(--warning)] mb-1">SUBSTACK 爆款 · HN #6 (338 赞 / 189 评)</div>
+              <div class="text-xs font-bold uppercase tracking-wider text-[var(--warning)] mb-1">HN #10 · 86 赞 · ARXIV:2612.40127 SLOPBENCH</div>
               <h4 class="font-headline text-base font-bold leading-snug">
-                《走进 DeepSeek 工程师的内心》：刘胜与谈 RSI、“大睡理论”与开源信念
+                AI 裁判 98–100% 力挺 16 轮润色文章，盲测人类却有 92% 嫌弃：自改写泡沫现形
               </h4>
-              <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
-                前北大未名超算队队长、DeepSeek V4.1 主力注意力内核开发者<strong>刘胜与</strong>（2025 年 4 月加入）在 12 月 28 日译发的年终长文中写道：“<em>与其让大洋彼岸的人革我的命，不如我自己革命自己</em>。”面对用自身代码加速递归自改进（RSI）终将淘汰人类编码的悖论与躺平“大睡理论”，他选择继续深耕开源，“让技术红利惠及普通人而非由少数闭源巨头裁决人类命运”。
+              <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--card)]"
+                   data-lightbox="assets/2026-12-31/09_arxiv_2612_40127.jpg"
+                   data-caption="arXiv:2612.40127 摘要页实拍：When Models Prefer What Humans Strongly Reject (SlopBench)"
+                   data-url="https://arxiv.org/abs/2612.40127">
+                <img loading="lazy" src="assets/2026-12-31/09_arxiv_2612_40127.jpg" alt="arXiv 2612.40127 SlopBench" class="w-full h-36 object-cover object-top block" />
+              </div>
+              <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2">
+                Su Hyeong Lee 等人构建 <strong>SlopBench</strong>：让 Opus 4.8 对 50 篇开放域论述连续进行 16 轮自我批评改写后，5 个 Claude 裁判在 <strong>98%–100%</strong> 对比中盛赞终稿（GPT 裁判为 69%–86%），然而盲测人类仅在 <strong>8.0%</strong> 情况下选择终稿——证实“模型生成器+模型裁判”共享盲区正批量制造废话黑话。
               </p>
-              <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" target="_blank" rel="noopener"
-                 class="inline-block mt-1.5 text-xs font-medium text-[var(--link)] hover:underline">阅读 Fred Gao 译介全文 ↗</a>
+              <a href="https://arxiv.org/abs/2612.40127" target="_blank" rel="noopener"
+                 class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">查看 SlopBench 论文 ↗</a>
             </div>
           </div>
 
           <!-- Right: Two Featured Visual Stories -->
           <div class="min-w-0 md:border-l border-[var(--border)] md:pl-7 space-y-5">
-            <!-- Lava Ansible Breach -->
+            <!-- Jonathan Huang How LLMs work -->
             <div>
-              <div class="text-xs font-bold uppercase tracking-wider text-[var(--error)] mb-1">HN #3 · 473 赞 / 112 评 · 基础设施供应链</div>
+              <div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)] mb-1">HN #3 · 693 赞 / 149 评 · 交互式科普</div>
               <h3 class="font-headline text-xl font-bold leading-snug">
-                Ansible 官方仓库遭零日漏洞攻破：全球自动化流水线拉响供应链警报
+                《How LLMs work》：从 Bigram 概率矩阵到 Transformer 权重的岁末必读图解
               </h3>
               <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
-                   data-lightbox="assets/2026-12-29/06_lava_ansible.jpg"
-                   data-caption="Lava Research 2026-12-28 实拍：揭露 Ansible 官方仓库严重供应链入侵漏洞"
-                   data-url="https://lava.security/blog/ansible-galaxy-compromise">
-                <img loading="lazy" src="assets/2026-12-29/06_lava_ansible.jpg" alt="Lava Research Ansible Galaxy compromise" class="w-full h-44 object-cover object-top block" />
+                   data-lightbox="assets/2026-12-31/05_jonathan_llms.jpg"
+                   data-caption="Jonathan Huang (jonathanlhuang.com/llms) 2026-12-29 长文实拍：How LLMs work 交互式概率矩阵"
+                   data-url="https://www.jonathanlhuang.com/llms/">
+                <img loading="lazy" src="assets/2026-12-31/05_jonathan_llms.jpg" alt="How LLMs work visual guide" class="w-full h-44 object-cover object-top block" />
               </div>
               <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2">
-                Lava 安全研究团队 12 月 28 日披露 Ansible Galaxy 官方仓库存在被利用的严重零日漏洞，攻击者可借恶意更新投毒受信任基础设施集合（甚至可覆盖管理员凭证），迫使依赖自动化编排的企业与云厂商紧急排查。
+                Jonathan Huang 于 12 月 29 日刊发的极简交互长文在年末引爆 HN 首页：从最朴素的二元语法转移概率表切入，步步拆解为何大语言模型只是高维条件概率预测器，在社区热议“罐中饿鬼”与过度拟人化的节点上堪称清醒剂。
               </p>
-              <a href="https://lava.security/blog/ansible-galaxy-compromise" target="_blank" rel="noopener"
-                 class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">阅读 Lava Research 报告 ↗</a>
+              <a href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noopener"
+                 class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">阅读完整图解 ↗</a>
             </div>
 
-            <!-- Inference Cooperative -->
+            <!-- Shrooms.md -->
             <div class="pt-4 border-t border-[var(--border)]">
-              <div class="text-xs font-bold uppercase tracking-wider text-[var(--success)] mb-1">HN #15 · 去中心化治理 · 开源反制</div>
+              <div class="text-xs font-bold uppercase tracking-wider text-[var(--success)] mb-1">HN #9 · 372 赞 · GITHUB 434 星 · 开发者文化反讽</div>
               <h3 class="font-headline text-xl font-bold leading-snug">
-                Inference Cooperative：“AI，共同治理”——按支付能力分级订阅的开源合作社
+                Shrooms.md：当 Agent 陷入死循环时，往上下文里塞进 27 万字“数字致幻剂”
               </h3>
               <div class="news-img-wrap mt-2 border border-[var(--border)] bg-[var(--background)]"
-                   data-lightbox="assets/2026-12-29/13_inference_coop.jpg"
-                   data-caption="Inference Cooperative (inference.coop) 实拍：会员共治、开源权重与绿电推理平台"
-                   data-url="https://inference.coop/">
-                <img loading="lazy" src="assets/2026-12-29/13_inference_coop.jpg" alt="Inference Cooperative homepage" class="w-full h-44 object-cover object-top block" />
+                   data-lightbox="assets/2026-12-31/06_shrooms_md.jpg"
+                   data-caption="GitHub xraymemory/shrooms.md 实时实拍：recreational drugs for your agent"
+                   data-url="https://github.com/xraymemory/shrooms.md">
+                <img loading="lazy" src="assets/2026-12-31/06_shrooms_md.jpg" alt="GitHub shrooms.md repository" class="w-full h-44 object-cover object-top block" />
               </div>
               <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2">
-                正当大厂陷入“隐私探针”与闭源锁定争议之际，新上线 HN 的 <strong>Inference Cooperative</strong> 尝试聚合开发者购买力：月费最低 $5 滑动定价，全员同享 $15 对话/API 额度、加密隐私保护及绿电开源权重模型选择权与一人一票治理席位。
+                针对年底流行的 <code>SOUL.md</code> 人格配置文件，<code>xraymemory</code> 推出幽默技能包 <strong>Shrooms.md</strong>：内置由洗碗机说明书、税法条文、潮汐表、登月档案与萨福诗句拼成的 27 万 Token <code>MIXTURE.md</code>，用 <code>/shrooms heroic</code> 给陷入局部死胡同的编码 Agent 制造上下文“Ego Death”，在 HN 衍生出“<em>能否把句子里的 AI 替换成罐子里的饿鬼</em>”爆红金句。
               </p>
-              <a href="https://inference.coop/" target="_blank" rel="noopener"
-                 class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">访问 Inference Cooperative ↗</a>
+              <a href="https://github.com/xraymemory/shrooms.md" target="_blank" rel="noopener"
+                 class="inline-block mt-1 text-xs font-medium text-[var(--link)] hover:underline">访问 GitHub 仓库 ↗</a>
             </div>
           </div>
         </div>
@@ -839,102 +855,111 @@
           <h2 class="font-headline text-xl sm:text-2xl font-bold tracking-wide uppercase">
             学术界与前沿论文 · SCIENCE &amp; ARXIV
           </h2>
-          <span class="text-xs text-[var(--muted-foreground)] font-mono">NATURE CITATION CRISIS · ARXIV CS.RO / CS.CL / CS.AI</span>
+          <span class="text-xs text-[var(--muted-foreground)] font-mono">ICML 2027 PREREGISTRATION · ARXIV:2612 (DEC 30) CS.AI / CS.RO / CS.CL</span>
         </div>
 
-        <!-- Nature Citation Hallucination + Springer Incident Banner -->
+        <!-- ICML 2027 P-Hacking Crackdown Banner with Screenshot -->
         <div class="mb-6 p-4 bg-[var(--background)] border-l-4 border-[var(--warning)] border border-[var(--border)]">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-            <span class="text-xs font-bold uppercase tracking-wider text-[var(--warning)]">🔬 学术诚信与出版危机 · NATURE &amp; SPRINGER NATURE</span>
-            <div class="flex gap-3 text-xs font-mono">
-              <a href="https://www.unite.ai/nature-paper-estimates-over-100-000-hallucinated-citations/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Nature 幻觉引文研究 ↗</a>
-              <a href="https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">Springer Nature 停摆通告 ↗</a>
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+            <div class="md:col-span-8 min-w-0">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold uppercase tracking-wider text-[var(--warning)]">🔬 学术诚信新规 · ICML 2027 PROGRAM &amp; INTEGRITY CHAIRS</span>
+                <a href="https://blog.icml.cc/2026/12/28/introducing-protections-against-p-hacking-and-llm-based-p-hacking/" target="_blank" rel="noopener" class="text-xs font-mono text-[var(--link)] hover:underline">ICML 官方博文 ↗</a>
+              </div>
+              <h3 class="font-headline text-lg sm:text-xl font-bold leading-snug">
+                ICML 2027 正式引入“反 p-hacking 与 LLM 提示词刷榜”预注册机制（12-31 截点前夕发声）
+              </h3>
+              <p class="font-editorial text-xs sm:text-sm leading-6 text-[var(--muted-foreground)] mt-1.5">
+                针对近年来科研论文广泛采用人类众包、合成数据及 <em>LLM-as-a-judge</em> 打分导致的统计失真，ICML 2027 程序主席与科学诚信主席团联合宣布：投稿系统新增可选“公共匿名预注册计划（OSF / AsPredicted）”字段。主席团直言“<strong>只要不断调整提示词，即便毫无真实效应也能刷出统计显著性</strong>”，呼吁学者在采数前锁定精确 Prompt、模型版本与解码参数。
+              </p>
+            </div>
+            <div class="md:col-span-4 min-w-0">
+              <div class="news-img-wrap border border-[var(--border)] bg-[var(--card)]"
+                   data-lightbox="assets/2026-12-31/08_icml_phacking.jpg"
+                   data-caption="ICML Blog 实拍：Introducing protections against p-hacking and LLM-based p-hacking"
+                   data-url="https://blog.icml.cc/2026/12/28/introducing-protections-against-p-hacking-and-llm-based-p-hacking/">
+                <img loading="lazy" src="assets/2026-12-31/08_icml_phacking.jpg" alt="ICML 2027 p-hacking protection blog" class="w-full h-36 object-cover object-top block" />
+              </div>
             </div>
           </div>
-          <h3 class="font-headline text-lg font-bold">
-            Nature 估算超 10 万条 AI 幻觉虚假引文渗入科研库；Springer Nature 遇袭致官网与 SNAPP 审稿停摆数日
-          </h3>
-          <p class="font-editorial text-xs sm:text-sm leading-6 text-[var(--muted-foreground)] mt-1">
-            康奈尔大学领衔发表于 <em>Nature</em> 的新研究测算，过去一年间已有<strong>超过 10 万条</strong>不存在的 AI 幻觉参考文献混入 arXiv、PubMed Central 与 SSRN 等核心数据库；雪上加霜的是，Springer Nature 自平安夜遭网袭后主动切断 <em>Nature</em> 及审稿系统 <em>SNAPP</em>，12 月 28 日本周起方才分阶段恢复访问。
-          </p>
         </div>
 
-        <!-- 4 Verified New arXiv 2612 Papers (2x2 grid) -->
+        <!-- 4 Verified Dec 30 arXiv Papers (2x2 grid) -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <!-- arXiv 1: WAM Beats VLA -->
+          <!-- arXiv 1: MemResidue -->
           <div class="min-w-0 flex flex-col">
-            <span class="text-xs font-mono text-[var(--primary)] font-bold">arXiv:2612.41454 · cs.RO 世界动作模型 vs VLA</span>
+            <span class="text-xs font-mono text-[var(--error)] font-bold">arXiv:2612.47006 · cs.AI · ICLR 2027 录用 · Agent 记忆残留</span>
             <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
-              WAM Beats VLA：同等规模严控对照下，世界动作模型全面领先视觉-语言-动作模型
+              MemResidue：Agent 跨任务持久记忆会携带“源头风险残留”，安全输出下暗藏隐患
             </h3>
             <div class="news-img-wrap mt-2.5 border border-[var(--border)] bg-[var(--background)]"
-                 data-lightbox="assets/2026-12-29/08_arxiv_2612_41454.jpg"
-                 data-caption="arXiv:2612.41454 摘要页实拍：WAM Beats VLA on Most Tasks in a Controlled Comparison"
-                 data-url="https://arxiv.org/abs/2612.41454">
-              <img loading="lazy" src="assets/2026-12-29/08_arxiv_2612_41454.jpg" alt="arXiv 2612.41454 WAM Beats VLA" class="w-full h-44 object-cover object-top block" />
+                 data-lightbox="assets/2026-12-31/10_arxiv_2612_47006.jpg"
+                 data-caption="arXiv:2612.47006 摘要页实拍：MemResidue Measuring Risk Propagation in Evolving Agent Memory"
+                 data-url="https://arxiv.org/abs/2612.47006">
+              <img loading="lazy" src="assets/2026-12-31/10_arxiv_2612_47006.jpg" alt="arXiv 2612.47006 MemResidue" class="w-full h-44 object-cover object-top block" />
             </div>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2.5 flex-1">
-              Ying Wu 等人对齐骨干规模（<code>Qwen3-VL-8B</code> vs <code>Wan2.2-TI2V-5B</code>）与同款 638M 流匹配动作专家，在 LIBERO、RoboTwin、RoboCasa 共 <strong>114 项任务</strong>中 <code>W-WAM</code> 胜出 <strong>62 项</strong>（平 20 项）；受扰动场景（LIBERO-Pro）领先幅度扩大至 <strong>9.08 个百分点</strong>，四项真机实验在干扰物条件下成功率 <strong>40% vs 26.67%</strong>——核心红利源自训练期的未来视频帧监督（+10.65 至 16.00 pp）。
+              Jingxian Shuai 等人测试 18 个模型、191 个跨三任务演化记忆样本发现：即使首轮表现完全合规，危险源头仍会在持久记忆中留存“记忆残渣”——问答轨与执行轨形成率分别达 <strong>65.1%</strong> 与 <strong>32.6%</strong>；保留记忆载体令二代残留再涨 <strong>+12.2 / +5.8 pp</strong>，并在 <code>A-MEM</code>、<code>Mem0</code> 与 <code>A-MemGuard</code> 上均测出正向风险传导。
             </p>
-            <a href="https://arxiv.org/abs/2612.41454" target="_blank" rel="noopener"
-               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.41454 ↗</a>
+            <a href="https://arxiv.org/abs/2612.47006" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.47006 ↗</a>
           </div>
 
-          <!-- arXiv 2: RSIBench -->
+          <!-- arXiv 2: Hidden in the Picture -->
           <div class="min-w-0 md:border-l border-[var(--border)] md:pl-6 flex flex-col">
-            <span class="text-xs font-mono text-[var(--success)] font-bold">arXiv:2612.41450 · cs.CL 递归自改进基准</span>
+            <span class="text-xs font-mono text-[var(--warning)] font-bold">arXiv:2612.46990 · cs.AI · 多智能体图像隐写密聊</span>
             <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
-              RSIBench：冻结权重下，AI Agent 能自我改写执行框架（Harness）实现泛化吗？
+              Hidden in the Picture：无需事先暗号，VLM Agent 竟能靠 SVG 绘图暗中接头？
             </h3>
             <div class="news-img-wrap mt-2.5 border border-[var(--border)] bg-[var(--background)]"
-                 data-lightbox="assets/2026-12-29/09_arxiv_2612_41450.jpg"
-                 data-caption="arXiv:2612.41450 摘要页实拍：RSIBench Can AI Agents Improve Their Own Harnesses?"
-                 data-url="https://arxiv.org/abs/2612.41450">
-              <img loading="lazy" src="assets/2026-12-29/09_arxiv_2612_41450.jpg" alt="arXiv 2612.41450 RSIBench" class="w-full h-44 object-cover object-top block" />
+                 data-lightbox="assets/2026-12-31/11_arxiv_2612_46990.jpg"
+                 data-caption="arXiv:2612.46990 摘要页实拍：Hidden in the Picture Can Agents Secretly Communicate Through Images?"
+                 data-url="https://arxiv.org/abs/2612.46990">
+              <img loading="lazy" src="assets/2026-12-31/11_arxiv_2612_46990.jpg" alt="arXiv 2612.46990 Hidden in the Picture" class="w-full h-44 object-cover object-top block" />
             </div>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2.5 flex-1">
-              Yuxuan Zhang 等人在 100 项跨终端、环境学习、软件工程与科学任务上测试 7 款模型：冻结权重仅允许模型依据轨迹迭代修改开源 <code>Pi</code> 框架并在<strong>未见留出集（held-out）</strong>验收。<code>Claude Opus 5</code> 取得 <strong>+8.33 个百分点</strong>留出集净增益；而 <code>GPT-5.5</code> 总体仅 +0.55 pp，且在科学训练集越改越好但在留出集反跌 <strong>8.33 pp</strong>，凸显必须用留出集防范自改进过拟合。
+              Rohit Saxena 与 Pasquale Minervini 对 7 款模型（42 组收发对）展开隐写实验：发送方将秘密短语藏入 SVG 渲染图后，接收方仅凭图像与 Python 分析即可自发破译——最强接收端 <strong>GPT-6 Astra</strong> 无提示直破 <strong>54.5%</strong> 自由编码消息（自然短语破译率为随机串的 <strong>3.9 倍</strong>）；独立 VLM 监考在 ≤5% 误报率下检出率为 <strong>72.3%–88.8%</strong>。
             </p>
-            <a href="https://arxiv.org/abs/2612.41450" target="_blank" rel="noopener"
-               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.41450 ↗</a>
+            <a href="https://arxiv.org/abs/2612.46990" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.46990 ↗</a>
           </div>
 
-          <!-- arXiv 3: RUA-R1 -->
+          <!-- arXiv 3: WoRV-0 -->
           <div class="min-w-0 pt-5 border-t border-[var(--border)] flex flex-col">
-            <span class="text-xs font-mono text-[var(--error)] font-bold">arXiv:2612.41437 · cs.RO 清华×无问芯穹具身 RL</span>
+            <span class="text-xs font-mono text-[var(--primary)] font-bold">arXiv:2612.47164 · cs.RO · 紧凑 9B 具身控制 VLM</span>
             <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
-              RUA-R1：横跨 7 大仿真器纯在线 RL 训出通用机器人代理，真机对齐 GPT-6 Astra 且提速 3.1×
+              WoRV-0：仅 401 H200 小时训出 9B 具身控制模型，RoboMME 93.1% 反超 GPT-6 Astra
             </h3>
             <div class="news-img-wrap mt-2.5 border border-[var(--border)] bg-[var(--background)]"
-                 data-lightbox="assets/2026-12-29/10_arxiv_2612_41437.jpg"
-                 data-caption="arXiv:2612.41437 摘要页实拍：RUA-R1 Scaling RL across Heterogeneous Simulators"
-                 data-url="https://arxiv.org/abs/2612.41437">
-              <img loading="lazy" src="assets/2026-12-29/10_arxiv_2612_41437.jpg" alt="arXiv 2612.41437 RUA-R1" class="w-full h-44 object-cover object-top block" />
+                 data-lightbox="assets/2026-12-31/12_arxiv_2612_47164.jpg"
+                 data-caption="arXiv:2612.47164 摘要页实拍：WoRV-0 Native Robot Control with Memory and Reasoning"
+                 data-url="https://arxiv.org/abs/2612.47164">
+              <img loading="lazy" src="assets/2026-12-31/12_arxiv_2612_47164.jpg" alt="arXiv 2612.47164 WoRV-0" class="w-full h-44 object-cover object-top block" />
             </div>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2.5 flex-1">
-              清华与无问芯穹团队以 <code>Qwen3.8-27B</code> 为底座，零人工示教、纯靠在线强化学习横跨 <strong>7 个仿真器、5 种物理引擎、10 种机器人构型（13,890 场景）</strong>，提出异步解耦群策略优化 <code>DAGPO</code>；在四大基准平均成功率达 <strong>80.0%</strong>（暴涨 +60.1 pp），并在四款单/双臂真机上零样本迁移打平 <strong>GPT-6 Astra</strong> 且端到端提速达 <strong>3.1 倍</strong>。
+              Suhwan Choi 等人提出紧凑型 <strong>9B</strong> 具身 VLM <code>WoRV-0</code>，通过文本动作接口 <code>Adaptive Keypose</code> 实现记忆追踪与结果推理：在 2.6 万条仿真示教上仅训练 <strong>401 H200 GPU 小时</strong>（算力仅为 PEAR 的 <strong>1/82</strong>、单轮耗时仅 <strong>1/84</strong>），即在 RoboMME 取得 <strong>93.1%</strong> 成功率（超越零样本 GPT-6 Astra 的 92.1%，远甩开源基线 2.6–18.5%），LIBERO-PRO 达 <strong>71.5%</strong>。
             </p>
-            <a href="https://arxiv.org/abs/2612.41437" target="_blank" rel="noopener"
-               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.41437 ↗</a>
+            <a href="https://arxiv.org/abs/2612.47164" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.47164 ↗</a>
           </div>
 
-          <!-- arXiv 4: Memory in the Last Place -->
+          <!-- arXiv 4: EchoCUA -->
           <div class="min-w-0 md:border-l border-[var(--border)] md:pl-6 pt-5 border-t border-[var(--border)] flex flex-col">
-            <span class="text-xs font-mono text-[var(--warning)] font-bold">arXiv:2612.41406 · cs.AI 编码 Agent 记忆边界</span>
+            <span class="text-xs font-mono text-[var(--success)] font-bold">arXiv:2612.47105 · cs.CL · Computer-Use Agent 加速</span>
             <h3 class="font-headline text-lg font-bold leading-snug mt-0.5">
-              末位记忆规则：给编码 Agent 的检索记忆加上“预付损失账户”，严控净损失上限
+              EchoCUA：利用令牌与候选截图双路无损投机，将电脑操作 Agent 端到端提速至两倍
             </h3>
             <div class="news-img-wrap mt-2.5 border border-[var(--border)] bg-[var(--background)]"
-                 data-lightbox="assets/2026-12-29/11_arxiv_2612_41406.jpg"
-                 data-caption="arXiv:2612.41406 摘要页实拍：Memory in the Last Place for Coding Agents"
-                 data-url="https://arxiv.org/abs/2612.41406">
-              <img loading="lazy" src="assets/2026-12-29/11_arxiv_2612_41406.jpg" alt="arXiv 2612.41406 Memory in the Last Place" class="w-full h-44 object-cover object-top block" />
+                 data-lightbox="assets/2026-12-31/13_arxiv_2612_47105.jpg"
+                 data-caption="arXiv:2612.47105 摘要页实拍：EchoCUA Accelerating Computer-Use Agents"
+                 data-url="https://arxiv.org/abs/2612.47105">
+              <img loading="lazy" src="assets/2026-12-31/13_arxiv_2612_47105.jpg" alt="arXiv 2612.47105 EchoCUA" class="w-full h-44 object-cover object-top block" />
             </div>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-2.5 flex-1">
-              针对 RAG 检索到错误历史补丁反而拖垮编码 Agent 的痛点，Mehmet Iscan 提出“先无记忆独立解题、全失败后再干净注入一条记忆并设共享损失预算”规则：在 MBPP+ 上每失败题净挽回 <strong>0.461 题</strong>；面对“能过单测却有错”的毒化补丁流，预算 5 将 <code>Qwen3.5-4B</code> 最大净损失锁在 <strong>4.0 题</strong>（无约束时惨亏 30.8 题）。
+              针对 GUI 操作 Agent 反复输出相似文本且苦等界面刷新的算力空转痛点，Xiangru Jian 等人提出 <strong>EchoCUA</strong>：解码期融合历史响应与轻量草稿树验证，动作后将死等窗口转为候选截图预填充与投机推理，在 OSWorld 与 MobileWorld 斩获 <strong>1.55×–3.09×</strong> 解码提速，端到端耗时锐减 <strong>39.7%–53.8%</strong> 且任务成功率零损失。
             </p>
-            <a href="https://arxiv.org/abs/2612.41406" target="_blank" rel="noopener"
-               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.41406 ↗</a>
+            <a href="https://arxiv.org/abs/2612.47105" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs font-medium text-[var(--link)] hover:underline">查看 arXiv:2612.47105 ↗</a>
           </div>
         </div>
       </section>
@@ -945,56 +970,56 @@
           <h2 class="font-headline text-xl sm:text-2xl font-bold tracking-wide uppercase">
             国内大模型三栏战报 · CHINA AI DISPATCH
           </h2>
-          <span class="text-xs text-[var(--muted-foreground)] font-mono">关键词：DeepSeek 工程师刷屏 · 400T 日均调用 · 国产芯片与推理融资</span>
+          <span class="text-xs text-[var(--muted-foreground)] font-mono">关键词：12-30 Qwen-Image-3.5 发布 · 梁汝波亲掌 Seed · 具身智能收官</span>
         </div>
 
         <!-- 3-Column China AI Grid (6 cards) -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
-            <div class="text-xs font-bold text-[var(--error)]">深度求索 · DeepSeek（工程文化与算力）</div>
-            <h3 class="font-headline text-base font-bold mt-1">V4.1 内核工程师随笔登 HN；昇腾 950DT 混训筑牢自主底座</h3>
+            <div class="text-xs font-bold text-[var(--error)]">阿里巴巴 · Qwen（12-30 重磅新发）</div>
+            <h3 class="font-headline text-base font-bold mt-1">Qwen-Image-3.5 正式上线：百轮编辑零漂移、图像文字渲染 1,544 Elo</h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
-              交付 DeepSeek V4.1 主力注意力内核的北大超算校友刘胜与年终随笔在海外引起强烈共鸣；技术侧 <code>V4.1-Flash</code> 已验证英伟达与华为<strong>昇腾 950DT</strong> 混合训练路径，稳守开源 MIT 生态性价比标杆。
+              12 月 30 日阿里发布专有 API 模型 <strong>Qwen-Image-3.5</strong>，支持 <strong>100+ 轮</strong>连续多轮像素级一致修改、最多 <strong>10 张</strong>参考图融合及原生 RGBA 透明通道输出，在 Arena 单图编辑斩获 <strong>1,481 Elo</strong>（并列全球第 3、国产第 1）、文字渲染高达 <strong>1,544 Elo</strong>，2K 出图仅 $0.024；配合新组建的“企业 AI 事业部”（统筹钉钉、千问办公、Qoder），全速进攻企业 Agent 交付（<a href="https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">发布解析 ↗</a>）。
             </p>
           </div>
 
           <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
             <div class="text-xs font-bold text-[var(--warning)]">字节跳动 · ByteDance（豆包 &amp; Seed）</div>
-            <h3 class="font-headline text-base font-bold mt-1">豆包日均处理迈过 400 万亿 Token，加速转向职场 Agent 创收</h3>
+            <h3 class="font-headline text-base font-bold mt-1">梁汝波亲自接掌 Seed 部门，火山引擎 19+ API SKU 冲刺多模态变现</h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
-              12 月最新披露显示豆包大模型家族日均 Token 吞吐量已越过 <strong>400 万亿</strong>大关，伴随 Seedream / Seedance 多模态矩阵渗透办公与短剧流水线，字节系 AI 年度经常性收入（ARR）进入快速放量期。
+              字节 12 月落地关键组织升级，CEO <strong>梁汝波</strong>亲任核心大模型 <strong>Seed</strong> 部门负责人以压缩汇报层级；火山引擎围绕 Seed 2.0 底座与 Seedance/Seedream 持续扩容，巩固豆包在 C 端入口与多轮指令遵循榜的领跑优势。
             </p>
           </div>
 
           <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
-            <div class="text-xs font-bold text-[var(--primary)]">阿里巴巴 · Qwen（全球开源底座）</div>
-            <h3 class="font-headline text-base font-bold mt-1">Qwen3 系列成今日 arXiv 机器人科研首选底座，稳占海外开源调用</h3>
+            <div class="text-xs font-bold text-[var(--primary)]">深度求索 · DeepSeek（V4.1-Flash）</div>
+            <h3 class="font-headline text-base font-bold mt-1">聚焦并行工具调用与 Computer Use，稳守全球开源编码性价比地板</h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
-              在今日发布的重磅论文中，<code>Qwen3-VL-8B</code>（WAM vs VLA）、<code>Qwen3.8-27B</code>（RUA-R1 跨 7 仿真器真机对齐 GPT-6 Astra）与 <code>Qwen3.5-4B</code> 密集担纲科研基座，开源影响力横跨具身与编码领域。
+              凭借 <code>DeepSeek-V4.1-Flash-1214</code> 在多步骤并行工具调用、Terminal-Bench 2.1 与 DeepSWE v1.1 的卓越表现，DeepSeek 继续以极致推理效率与开放权重锚定全球开发者基本盘。
             </p>
           </div>
 
           <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
-            <div class="text-xs font-bold text-[var(--success)]">腾讯 · Tencent（混元 Hy4.1 &amp; WorkBuddy）</div>
-            <h3 class="font-headline text-base font-bold mt-1">Hy4.1 Flash 深度耦合 WorkBuddy，主打低成本办公自动化</h3>
+            <div class="text-xs font-bold text-[var(--success)]">月之暗面 · Moonshot AI（Kimi K3.2 Flash）</div>
+            <h3 class="font-headline text-base font-bold mt-1">K3.2 Flash 百万原生视听上下文年末密集落地海外无服务器推理平台</h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
-              腾讯以年末推出的开源多模态 MoE 模型 <strong>Hy4.1 Flash</strong>（220B/12B 激活）为引擎，全线绑定企业办公智能体 <strong>WorkBuddy</strong>，切入网页导航、表单审批与前端编程等高确定性企服变现场景。
+              以 K3.1 Pro 约 1/8 参数量打造、原生支持 1M 上下文与视听理解的 <strong>Kimi K3.2 Flash</strong>（$0.30/M 输入）在 12 月末接连上线 Fireworks 等海外平台，强化长文档深度研究竞争力。
             </p>
           </div>
 
           <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
-            <div class="text-xs font-bold text-[var(--primary)]">月之暗面 Kimi &amp; 智谱 GLM</div>
-            <h3 class="font-headline text-base font-bold mt-1">K3.2 Flash 百万原生上下文拼性价比；AutoGLM 聚焦跨应用操作</h3>
+            <div class="text-xs font-bold text-[var(--primary)]">腾讯混元 &amp; 智谱 AI（GLM-5.3 / WorkBuddy）</div>
+            <h3 class="font-headline text-base font-bold mt-1">企服协同与独立安全评测双轨推进，抢占 2027“进工位”入口</h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
-              月之暗面凭 <strong>Kimi K3.2 Flash</strong>（1M 原生视听，$0.30/M 输入）巩固长文档深度研究护城河；智谱 AI 持续推进 <code>GLM-5</code> 与 <strong>AutoGLM</strong> 模拟人手跨应用操作电脑能力。
+              腾讯借 <code>Hy4.1 Flash</code> 与 <strong>WorkBuddy</strong> 深耕微信/企微办公自动化闭环；智谱 AI 凭 <code>GLM-5.2 / 5.3</code> 在 NIST/CAISI 等年末基准评测稳居开源编码与 MoE 性价比一线。
             </p>
           </div>
 
           <div class="p-4 border border-[var(--border)] bg-[var(--background)]">
-            <div class="text-xs font-bold text-[var(--error)]">国产芯片与融资 · 小鹏图灵 &amp; NanoTrix</div>
-            <h3 class="font-headline text-base font-bold mt-1">小鹏图灵芯片切入 L4 重卡物理 AI；杭州 NanoTrix 获数亿元融资</h3>
+            <div class="text-xs font-bold text-[var(--error)]">国产具身智能收官（蚂蚁 Robbyant / 宇树 / 智元）</div>
+            <h3 class="font-headline text-base font-bold mt-1">蚂蚁 Robbyant 获 $8.98 亿融资估值冲 $29 亿，物理 AI 迎量产竞速</h3>
             <p class="font-editorial text-xs leading-6 text-[var(--muted-foreground)] mt-1.5">
-              <strong>小鹏汽车芯片部门</strong>与 Senior Intelligent Driving、JOYNEXT 签署三方框架协议，将自研<strong>图灵 AI 芯片</strong>推向重卡干线物流 L4 物理 AI；杭州 <strong>NanoTrix</strong> 亦获元璟与商汤国香资本数亿元 Pre-A/A+ 轮押注大型推理系统（<a href="https://www.unite.ai/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">小鹏 ↗</a> · <a href="https://www.unite.ai/nanotrix-raises-several-hundred-million-rmb-in-pre-a-and-pre-a-plus-rounds/" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline">NanoTrix ↗</a>）。
+              随着人形机器人大脑研发商 <strong>Robbyant</strong> 斩获 <strong>$8.98 亿</strong>巨额融资（估值 <strong>$29 亿</strong>），叠加宇树、智元量产交付与普渡机器人融资破 $20 亿估值，中国具身智能产业链正与海外 Physical Intelligence 展开正面竞速。
             </p>
           </div>
         </div>
@@ -1003,10 +1028,12 @@
       <!-- Newspaper Colophon Footer -->
       <footer class="mt-6 pt-4 double-rule-top flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
         <div class="font-editorial">
-          <strong>THE AI CHRONICLE · 人工智能纪事报</strong> — 2026年12月29日第 363 期 · 10 处原始网页实拍（X 因登录墙及无头限制按规跳过截图，YouTube 3 档播客已通过官方 RSS 实时校验直链）
+          <strong>THE AI CHRONICLE · 人工智能纪事报</strong> — 2026年12月31日第 365 期（年终收官版） · 13 处原始网页实拍（X 因登录墙及无头限制按规跳过截图，YouTube 3 档播客已通过官方 RSS 2026-12-31 08:33 CST 实时校验直链）
         </div>
         <div class="font-mono flex items-center gap-3">
-          <a href="2026-12-28.html" class="text-[var(--link)] hover:underline">往期 2026-12-28</a>
+          <a href="2026-12-29.html" class="text-[var(--link)] hover:underline">往期 2026-12-29</a>
+          <span>·</span>
+          <a href="2026-12-28.html" class="text-[var(--link)] hover:underline">12-28</a>
           <span>·</span>
           <a href="2026-12-27.html" class="text-[var(--link)] hover:underline">12-27</a>
           <span>·</span>
